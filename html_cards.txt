@@ -1,0 +1,6 @@
+  <div class="project-card2">
+            <img src="./img/BNS.jpg" alt="Project 2" class="bns-img">
+            <h3 class="project-title">BrandNew Salon</h3>
+            <p class="project-description">unfortunately this project is still in progress</p>
+            <a href="#" class="btn-primary">unavailable</a>
+        </div>

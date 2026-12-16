@@ -1,0 +1,416 @@
+/* ==========================================================================
+   1. Root Variables & Reset
+   ========================================================================== */
+:root {
+    --bg-dark: #0b0b0d;       /* Deep slate background */
+    --card-dark: #131317;     /* Secondary container charcoal */
+    --text-white: #ffffff;    /* Primary crisp headers */
+    --text-muted: #9494a1;    /* Highly readable body text */
+    --lime-accent: #76ff03;   /* Your signature bright green - clean accent */
+    --lime-glow: rgba(118, 255, 3, 0.08);
+    --border-color: #222227;  /* Clean separation borders */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   2. Sticky Navigation
+   ========================================================================== */
+.navbar {
+  background-color: rgba(11, 11, 13, 0.85);
+    backdrop-filter: blur(12px);
+    position: sticky;
+    top: 0;
+    z-index: 2000;
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 2rem;
+}
+
+.nav-logo {
+    color: var(--text-white);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.nav-logo span {
+    color: var(--lime-accent);
+}
+
+.nav-links {
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-item {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+}
+
+.nav-item:hover {
+    color: var(--text-white);
+}
+
+/* Replaced heavy lime bar with fine neon glowing active item indicator */
+.nav-item.active {
+    color: var(--lime-accent);
+    background-color: var(--lime-glow);
+    border: 1px solid var(--lime-accent);
+}
+
+/* ==========================================================================
+   3. Dev Workspace Hero
+   ========================================================================== */
+.hero-section {
+    padding: 7rem 2rem;
+    text-align: center;
+    border-bottom: 1px solid var(--border-color);
+    background: radial-gradient(circle at center, #1b2614 0%, var(--bg-dark) 100%);
+}
+
+.hero-tag {
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--lime-accent);
+    font-size: 0.9rem;
+    display: block;
+    margin-bottom: 0.75rem;
+}
+
+.hero-title {
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    margin-bottom: 0.75rem;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    font-weight: 300;
+}
+
+/* ==========================================================================
+   4. Structured Profile Area
+   ========================================================================== */
+.main-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    
+}
+
+/* Clean Terminal Window Wrapper */
+.profile-card {
+    background-color: var(--card-dark);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+   width: 80%;
+  height: 344px;
+  max-width: 1200px;
+  margin: 69px;
+}
+
+/* Decorative IDE Header Dots */
+.window-header {
+    background-color: #121214;
+    padding: 0.75rem 1.2rem;
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}
+.dot.red { background-color: #ff5f56; }
+.dot.yellow { background-color: #ffbd2e; }
+.dot.green { background-color: #27c93f; }
+
+.window-title {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-left: 0.5rem;
+}
+
+.card-content {
+    display: flex;
+    align-items: center;
+    gap: 3.5rem;
+    padding: 3rem;
+    margin: 0,0,0,0;
+}
+.window-header3
+{
+    background-color: #121214;
+    padding: 0.75rem 1.2rem;
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.projects-grid3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Places cards in a row */
+  gap: 20px;                                                  /* Space between cards */
+  margin-top: 20px;
+}
+
+.project-card3 {
+  border: 1px solid #333;                                      /* Optional: outline for cards */
+  border-radius: 8px;
+  padding: 16px;
+  background: #1e1e1e;                                        /* Dark theme card background */
+}/* project cards img */
+
+.dsl-img ,.bns-img{
+    width: 20%;
+    height: 50%;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
+
+/* Profile Image Frames */
+.profile-img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 2px solid var(--lime-accent); /* Green outline accents image nicely */
+    box-shadow: 0 0 20px var(--lime-glow);
+}
+
+.skill-card{
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    margin: 5.5rem 0.5rem 0.5rem 1.5rem;
+    display: flex;
+    flex-direction: row;
+    gap: 90px;
+    align-items: center;
+}
+
+/* skill icons */
+.skill-icon1 {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    display: grid;
+    flex-direction: row;
+    gap: 30px;
+    align-items: center;
+   
+}
+
+.skill-icon2 {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    display: grid;
+    flex-direction: row;
+    gap: 30px;
+    align-items: center;
+   
+}
+
+.skill-icon3 {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    margin: 0.5rem 0.5rem 0.5rem 0.5rem;
+    display: grid;
+}
+
+.skill-icon4 {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    margin: 0.5rem 0.5rem 0.5rem 0.5rem;
+    display: grid;
+}
+
+.skill-icon5 {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    margin: 0.5rem 0.5rem 0.5rem 0.5rem;
+    display: grid;
+    
+}
+
+
+.intro-text {
+    flex: 1;
+}
+
+.section-title {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+}
+
+.intro-text p {
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+    font-size: 1.05rem;
+}
+
+.card-content a {
+    display: inline flow-root;
+}
+/* Call-to-action button colored with green contrast accents */
+.btn-primary {
+    display: inline-block;
+    background-color: transparent;
+    color: var(--lime-accent);
+    border: 1px solid var(--lime-accent);
+    text-decoration: none;
+    padding: 0.65rem 1.5rem;
+    border-radius: 4px;
+    font-weight: 600;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--lime-accent);
+    color: #121214; /* Flips color on hover cleanly for visibility */
+    box-shadow: 0 0 15px var(--lime-glow);
+}
+/* ==========================================================================
+   5. Developer Footer
+   ========================================================================== */
+.site-footer {
+    background-color: var(--card-dark);
+    border-top: 1px solid var(--border-color);
+    padding: 4rem 2rem 3rem 2rem;
+    margin-top: 6rem;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 4rem;
+}
+
+.footer-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.footer-logo {
+    color: var(--text-white);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.footer-logo span {
+    color: var(--lime-accent);
+}
+
+.footer-credits {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.footer-links {
+    display: flex;
+    gap: 4rem;
+}
+
+.footer-col {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.footer-col h4 {
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--text-white);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+}
+
+.footer-col a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+.footer-col a:hover {
+    color: var(--text-white);
+}
+
+/* Specific styling for social links to pop with lime color accent on hover */
+.footer-col .social-link:hover {
+    color: var(--lime-accent);
+    text-shadow: 0 0 8px var(--lime-glow);
+}
+
+/* Desktop to Mobile adjustment layout template */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 3rem;
+    }
+    
+    .footer-links {
+        gap: 3rem;
+    }
+}
+
+/* Responsive Scaling for smaller phone windows */
+@media (max-width: 768px) {
+    .card-content {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem;
+        gap: 2rem;
+    }
+}

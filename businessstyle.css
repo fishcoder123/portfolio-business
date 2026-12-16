@@ -1,0 +1,315 @@
+/* ==========================================================================
+   1. System Architecture Tokens & Reset
+   ========================================================================== */
+:root {
+    --bg-main: #0b0b0d;        /* Deep agency base charcoal */
+    --surface: #131317;        /* Clean structural cards */
+    --text-pure: #ffffff;
+    --text-muted: #9494a1;
+    --lime-brand: #76ff03;     /* Iconic lime green pop */
+    --border: #222227;         /* Precision separation panels */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-pure);
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   2. Navbar Container
+   ========================================================================== */
+.navbar {
+    background-color: rgba(11, 11, 13, 0.85);
+    backdrop-filter: blur(12px);
+    position: sticky;
+    top: 0;
+    z-index: 2000;
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 2rem;
+}
+
+.nav-logo {
+    color: var(--text-pure);
+    font-size: 1.35rem;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: 0.05em;
+}
+
+.nav-logo span {
+    color: var(--lime-brand);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-item {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+.nav-item:hover {
+    color: var(--text-pure);
+}
+
+.nav-btn {
+    background-color: var(--text-pure);
+    color: var(--bg-main);
+    text-decoration: none;
+    padding: 0.5rem 1.25rem;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.nav-btn:hover {
+    background-color: var(--lime-brand);
+}
+
+/* ==========================================================================
+   3. Engineering Hero Area
+   ========================================================================== */
+.hero-section {
+    padding: 11rem 2rem 9rem 2rem;
+    background: radial-gradient(ellipse at top right, #15220c 0%, var(--bg-main) 65%);
+    border-bottom: 1px solid var(--border);
+}
+
+.hero-container {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.hero-badge {
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--lime-brand);
+    font-size: 0.85rem;
+    letter-spacing: 0.12em;
+    margin-bottom: 1.5rem;
+}
+
+.hero-title {
+    font-size: 3.75rem;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+    margin-bottom: 1.5rem;
+}
+
+.hero-subtitle {
+    color: var(--text-muted);
+    font-size: 1.25rem;
+    font-weight: 400;
+    max-width: 720px;
+    margin: 0 auto 3rem auto;
+}
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.btn-primary {
+    background-color: var(--lime-brand);
+    color: var(--bg-main);
+    text-decoration: none;
+    padding: 0.85rem 2rem;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: opacity 0.2s ease;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+.btn-secondary {
+    border: 1px solid var(--border);
+    color: var(--text-pure);
+    text-decoration: none;
+    padding: 0.85rem 2rem;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.btn-secondary:hover {
+    background-color: var(--surface);
+}
+
+/* ==========================================================================
+   4. Layer Stack Grid Layout
+   ========================================================================== */
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 7rem 2rem;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 4.5rem;
+}
+
+.section-tag {
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--lime-brand);
+    font-size: 0.85rem;
+}
+
+.section-title {
+    font-size: 2.25rem;
+    margin-top: 0.5rem;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.service-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    padding: 2.5rem;
+    border-radius: 6px;
+    transition: border-color 0.3s ease, transform 0.2s ease;
+}
+
+.service-card:hover {
+    border-color: var(--lime-brand);
+    transform: translateY(-2px);
+}
+
+.card-icon {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.4rem;
+    color: var(--lime-brand);
+    margin-bottom: 1.25rem;
+    font-weight: 600;
+}
+
+.service-card h3 {
+    font-size: 1.35rem;
+    margin-bottom: 0.75rem;
+    letter-spacing: -0.01em;
+}
+
+.service-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   5. Technical Footer Layout
+   ========================================================================== */
+.site-footer {
+    background-color: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 5rem 2rem 4rem 2rem;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 4rem;
+}
+
+.footer-brand {
+    max-width: 320px;
+}
+
+.footer-logo {
+    font-size: 1.35rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+}
+
+.footer-logo span {
+    color: var(--lime-brand);
+}
+
+.footer-tagline {
+    color: var(--text-muted);
+    margin: 1rem 0 2rem 0;
+    font-size: 0.95rem;
+}
+
+.footer-copy {
+    color: #5b5b66;
+    font-size: 0.85rem;
+}
+
+.footer-navigation {
+    display: flex;
+    gap: 6rem;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.footer-column h4 {
+    color: var(--text-pure);
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.footer-column a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+.footer-column a:hover {
+    color: var(--lime-brand);
+}
+
+/* Responsive Structural Breakdown */
+@media (max-width: 968px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+    .footer-container {
+        flex-direction: column;
+        gap: 3rem;
+    }
+    .hero-title {
+        font-size: 2.75rem;
+    }
+}
