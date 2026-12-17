@@ -197,7 +197,7 @@ body {
 
 .services-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+
     gap: 2rem;
 }
 
@@ -212,6 +212,44 @@ body {
 .service-card:hover {
     border-color: var(--lime-brand);
     transform: translateY(-2px);
+}
+/* Pricing cards can share the same styling as service cards */
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto; /* Lets narrow screens scroll horizontally instead of squeezing columns */
+}
+
+.pricing-table {
+  width: 100%;
+  border-collapse: collapse; /* Merges cell borders into clean lines */
+  text-align: left;
+  border: 1px solid #76ff03; /* Adds a subtle border around the table */
+  border-radius: 6%; /* Rounds the corners of the table */
+}
+
+.pricing-header {
+  background-color: #191c18;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.pricing-table th,
+.pricing-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #76ff03;
+  vertical-align: top;
+}
+
+
+
+.pricing-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    padding: 2.5rem;
+    border-radius: 6px;
+    transition: border-color 0.3s ease, transform 0.2s ease;
 }
 
 .card-icon {
