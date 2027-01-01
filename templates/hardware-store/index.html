@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oak Street Hardware &amp; General Store</title>
+  <meta name="description" content="Independent hardware and general store for tools, paint, garden supplies, and friendly advice.">
+
+  <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;800&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER: logo, search-style box, nav ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <!-- CUSTOMIZE: store name -->
+      <a class="logo" href="#top">
+        <span class="logo-badge" aria-hidden="true">&#9874;</span>
+        <span>Oak Street <small>Hardware &amp; General Store</small></span>
+      </a>
+
+      <!-- Search box is for looks only. To make it work, connect it to your store's search. -->
+      <form class="search" action="#" role="search">
+        <label class="sr-only" for="q">Search products</label>
+        <input id="q" type="search" placeholder="Search tools, paint, parts...">
+        <button type="submit">Search</button>
+      </form>
+
+      <nav class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="#departments">Departments</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== BENTO HERO: tiles of different sizes ===== -->
+    <section class="bento" aria-label="Welcome">
+      <div class="tile tile-welcome">
+        <p class="kicker">Serving the neighborhood since 1962</p>
+        <h1>If we don't have it, you probably don't need it.</h1>
+        <p>Tools, paint, plumbing parts, garden supplies, and the know-how to use them.</p>
+        <a class="btn" href="#departments">Browse Departments</a>
+      </div>
+
+      <!-- PLACEHOLDER PHOTO. Replace this <div> with:
+           <img class="tile tile-photo" src="img/aisle.jpg" alt="Store aisle"> -->
+      <div class="tile tile-photo" role="img" aria-label="Placeholder photo of the store"></div>
+
+      <div class="tile tile-hours">
+        <h2>Open today</h2>
+        <p class="big">7 AM &ndash; 7 PM</p>
+        <a href="#visit">All hours &rarr;</a>
+      </div>
+
+      <div class="tile tile-deal">
+        <p class="kicker">This week</p>
+        <h2>Key cutting $2.99</h2>
+        <p>While you wait at the front counter.</p>
+      </div>
+
+      <div class="tile tile-help">
+        <h2>Ask us anything</h2>
+        <p>Our staff has fixed just about everything. Bring in the broken part!</p>
+      </div>
+    </section>
+
+    <!-- ===== DEPARTMENTS ===== -->
+    <section class="departments" id="departments">
+      <div class="section-head">
+        <h2>Departments</h2>
+        <p>Eight aisles of everything for your home, yard, and workshop.</p>
+      </div>
+
+      <ul class="dept-grid">
+        <li><span class="dept-icon" aria-hidden="true">&#128296;</span><h3>Hand &amp; Power Tools</h3><p>Drills, saws, hammers, and blades.</p></li>
+        <li><span class="dept-icon" aria-hidden="true">&#127912;</span><h3>Paint &amp; Stain</h3><p>Custom color matching while you wait.</p></li>
+        <li><span class="dept-icon" aria-hidden="true">&#128167;</span><h3>Plumbing</h3><p>Faucets, fittings, and repair kits.</p></li>
+        <li><span class="dept-icon" aria-hidden="true">&#128161;</span><h3>Electrical</h3><p>Bulbs, outlets, wire, and breakers.</p></li>
+        <li><span class="dept-icon" aria-hidden="true">&#127793;</span><h3>Garden &amp; Lawn</h3><p>Seeds, soil, hoses, and feeders.</p></li>
+        <li><span class="dept-icon" aria-hidden="true">&#128273;</span><h3>Keys &amp; Locks</h3><p>Key cutting and lock replacement.</p></li>
+        <li><span class="dept-icon" aria-hidden="true">&#129529;</span><h3>Cleaning &amp; Home</h3><p>Everyday household essentials.</p></li>
+        <li><span class="dept-icon" aria-hidden="true">&#129717;</span><h3>Lumber &amp; Building</h3><p>Boards, fasteners, and adhesives.</p></li>
+      </ul>
+    </section>
+
+    <!-- ===== SERVICES: alternating rows ===== -->
+    <section class="services" id="services">
+      <div class="service-feature">
+        <div class="service-art art-1" role="img" aria-label="Placeholder image for paint mixing"></div>
+        <div>
+          <p class="kicker">Service</p>
+          <h2>Custom paint mixing</h2>
+          <p>Bring a paint chip, a fabric swatch, or even a photo. We'll match the color and mix it in any finish.</p>
+        </div>
+      </div>
+      <div class="service-feature reverse">
+        <div class="service-art art-2" role="img" aria-label="Placeholder image for tool rental"></div>
+        <div>
+          <p class="kicker">Service</p>
+          <h2>Tool &amp; equipment rental</h2>
+          <p>Carpet cleaners, pressure washers, tillers, and ladders by the day or weekend.</p>
+        </div>
+      </div>
+      <div class="service-feature">
+        <div class="service-art art-3" role="img" aria-label="Placeholder image for screen repair"></div>
+        <div>
+          <p class="kicker">Service</p>
+          <h2>Window screen repair</h2>
+          <p>Drop off your screens and pick them up repaired, usually within a few days.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== VISIT ===== -->
+    <section class="visit" id="visit">
+      <div class="visit-inner">
+        <div>
+          <h2>Stop by the store</h2>
+          <!-- CUSTOMIZE -->
+          <p>12 Oak Street<br>Your Town, ST 00000</p>
+          <p><a href="tel:+15555550108">(555) 555-0108</a><br><a href="mailto:hello@example.com">hello@example.com</a></p>
+        </div>
+        <table class="hours">
+          <tr><th scope="row">Monday &ndash; Friday</th><td>7:00 AM &ndash; 7:00 PM</td></tr>
+          <tr><th scope="row">Saturday</th><td>8:00 AM &ndash; 6:00 PM</td></tr>
+          <tr><th scope="row">Sunday</th><td>10:00 AM &ndash; 4:00 PM</td></tr>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Oak Street Hardware &amp; General Store</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rolling Smoke BBQ | Food Truck</title>
+  <meta name="description" content="Smoked brisket, pulled pork, and street tacos from our food truck. Find us around town.">
+
+  <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER: chunky top bar ===== -->
+  <header class="site-header">
+    <div class="topbar">
+      <!-- CUSTOMIZE: truck name -->
+      <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">&#9733;</span> Rolling Smoke <em>BBQ</em></a>
+      <nav class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#schedule">Where We Are</a></li>
+          <li><a href="#catering">Catering</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Scrolling-style ticker (static text, just a design element) -->
+  <div class="ticker" aria-hidden="true">
+    <p>SMOKED LOW &amp; SLOW &bull; BRISKET &bull; PULLED PORK &bull; STREET TACOS &bull; FOLLOW THE SMOKE &bull; SMOKED LOW &amp; SLOW &bull; BRISKET &bull; PULLED PORK &bull; STREET TACOS &bull; FOLLOW THE SMOKE &bull;</p>
+  </div>
+
+  <main id="top">
+
+    <!-- ===== HERO: asymmetric, big type with tilted truck card ===== -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="sticker">Now booking events!</p>
+        <h1>Follow<br>the <span>smoke.</span></h1>
+        <p class="hero-lead">Texas-style brisket, pulled pork, and smoked street tacos served hot from the truck window.</p>
+        <div class="hero-actions">
+          <a class="btn btn-yellow" href="#schedule">Find the Truck</a>
+          <a class="btn btn-ghost" href="#menu">Today's Menu</a>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <!-- PLACEHOLDER PHOTO. To use a real photo of your truck, replace the <svg>...</svg>
+             inside this div with: <img src="img/truck.jpg" alt="Our food truck"> -->
+        <div class="truck-card">
+          <svg viewBox="0 0 400 240" role="img" aria-label="Illustration of a food truck">
+            <rect x="20" y="50" width="270" height="130" rx="10" fill="#f4c430"/>
+            <path d="M290 90 h50 l35 45 v45 h-85 z" fill="#e4572e"/>
+            <rect x="305" y="100" width="45" height="32" rx="4" fill="#bfe3ea"/>
+            <rect x="45" y="75" width="150" height="70" rx="6" fill="#1b1b1b"/>
+            <rect x="210" y="75" width="60" height="105" rx="4" fill="#1b1b1b"/>
+            <circle cx="90" cy="185" r="26" fill="#1b1b1b"/>
+            <circle cx="90" cy="185" r="11" fill="#d9d9d9"/>
+            <circle cx="320" cy="185" r="26" fill="#1b1b1b"/>
+            <circle cx="320" cy="185" r="11" fill="#d9d9d9"/>
+            <text x="120" y="120" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="30" fill="#f4c430">BBQ</text>
+          </svg>
+          <p class="truck-card-label">Today: <strong>Riverside Park, 11&ndash;2</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MENU: ticket stubs ===== -->
+    <section class="menu" id="menu">
+      <div class="section-title">
+        <h2>The Menu</h2>
+        <p>Served until we sell out.</p>
+      </div>
+
+      <ul class="tickets">
+        <li class="ticket">
+          <span class="ticket-no">01</span>
+          <h3>Brisket Plate</h3>
+          <p>Half pound of sliced brisket, pickles, onions, white bread.</p>
+          <span class="ticket-price">$16</span>
+        </li>
+        <li class="ticket">
+          <span class="ticket-no">02</span>
+          <h3>Pulled Pork Sandwich</h3>
+          <p>Slow-smoked pork shoulder, slaw, house sauce, brioche bun.</p>
+          <span class="ticket-price">$12</span>
+        </li>
+        <li class="ticket">
+          <span class="ticket-no">03</span>
+          <h3>Smoked Tacos (3)</h3>
+          <p>Brisket or chicken, corn tortillas, cilantro, lime, salsa verde.</p>
+          <span class="ticket-price">$11</span>
+        </li>
+        <li class="ticket">
+          <span class="ticket-no">04</span>
+          <h3>Loaded Mac &amp; Cheese</h3>
+          <p>Creamy mac topped with chopped brisket and crispy onions.</p>
+          <span class="ticket-price">$10</span>
+        </li>
+        <li class="ticket">
+          <span class="ticket-no">05</span>
+          <h3>Burnt Ends Bowl</h3>
+          <p>Caramelized brisket ends over rice with pickled jalape&ntilde;os.</p>
+          <span class="ticket-price">$15</span>
+        </li>
+        <li class="ticket">
+          <span class="ticket-no">06</span>
+          <h3>Banana Pudding</h3>
+          <p>Made fresh every morning with vanilla wafers.</p>
+          <span class="ticket-price">$5</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== SCHEDULE: weekly stops as a vertical timeline ===== -->
+    <section class="schedule" id="schedule">
+      <div class="schedule-intro">
+        <h2>Where to<br>find us</h2>
+        <p>Our stops change week to week. Follow us on social media for daily updates and sell-out alerts.</p>
+        <!-- CUSTOMIZE: social link -->
+        <a class="btn btn-dark" href="#">@rollingsmokebbq</a>
+      </div>
+
+      <ol class="stops">
+        <li><span class="day">Mon</span><div><strong>Closed</strong><small>Restocking the smoker</small></div></li>
+        <li><span class="day">Tue</span><div><strong>Downtown Food Court</strong><small>11:00 AM &ndash; 2:00 PM</small></div></li>
+        <li><span class="day">Wed</span><div><strong>Riverside Park</strong><small>11:00 AM &ndash; 2:00 PM</small></div></li>
+        <li><span class="day">Thu</span><div><strong>Northside Brewery</strong><small>5:00 PM &ndash; 9:00 PM</small></div></li>
+        <li><span class="day">Fri</span><div><strong>Friday Night Market</strong><small>5:00 PM &ndash; 10:00 PM</small></div></li>
+        <li><span class="day">Sat</span><div><strong>Farmers Market</strong><small>8:00 AM &ndash; 1:00 PM</small></div></li>
+      </ol>
+    </section>
+
+    <!-- ===== CATERING ===== -->
+    <section class="catering" id="catering">
+      <div class="catering-box">
+        <h2>Feed your crew</h2>
+        <p>We cater office lunches, weddings, and parties for 20 to 300 people. Tell us your date and we'll send a quote.</p>
+        <!-- This form does not send anything yet. Connect it to a form handler
+             (for example Formspree, or your own PHP script) by setting the action="" and method="post". -->
+        <form class="catering-form" action="#" method="post">
+          <label>Name <input type="text" name="name" required></label>
+          <label>Email <input type="email" name="email" placeholder="you@example.com" required></label>
+          <label>Event date <input type="date" name="date"></label>
+          <label>Guests <input type="number" name="guests" min="1" placeholder="50"></label>
+          <button class="btn btn-yellow" type="submit">Request a Quote</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p class="footer-logo">Rolling Smoke BBQ</p>
+    <p><a href="tel:+15555550187">(555) 555-0187</a> &middot; <a href="mailto:hello@example.com">hello@example.com</a></p>
+    <p class="fine">&copy; 2026 Rolling Smoke BBQ</p>
+  </footer>
+
+</body>
+</html>

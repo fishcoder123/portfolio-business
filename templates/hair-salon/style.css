@@ -1,0 +1,285 @@
+/* ==========================================================
+   WILLOW & BLOOM HAIR STUDIO  -  soft, elegant salon
+   Layout: fixed LEFT SIDEBAR navigation, editorial hero with a
+   tall arched photo, refined price lists, offset gallery.
+   ========================================================== */
+
+/* COLORS & FONTS */
+:root {
+  --blush: #f8f1ec;
+  --blush-deep: #efe0d8;
+  --rose: #b9827a;
+  --rose-dark: #8f5d57;
+  --plum: #3b2a2e;
+  --sage: #a9b5a0;
+  --white: #fffdfa;
+
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-body: "Jost", "Segoe UI", Arial, sans-serif;
+
+  --sidebar-width: 260px;
+}
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--blush);
+  color: var(--plum);
+  font-family: var(--font-body);
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+h1, h2, h3 { font-family: var(--font-display); font-weight: 500; line-height: 1.1; margin-top: 0; }
+a { color: var(--rose-dark); }
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--rose-dark);
+  margin: 0 0 0.75rem;
+}
+
+/* ---------- Layout: sidebar + content ---------- */
+.layout {
+  display: grid;
+  grid-template-columns: var(--sidebar-width) 1fr;
+}
+
+.sidebar {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  background: var(--plum);
+  color: var(--blush);
+  padding: 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  line-height: 0.95;
+  color: var(--blush);
+  text-decoration: none;
+}
+.logo em { color: var(--rose); font-style: italic; }
+.logo span {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  margin-top: 0.75rem;
+}
+
+.side-nav ul { list-style: none; margin: 0; padding: 0; }
+.side-nav li { border-bottom: 1px solid rgba(248, 241, 236, 0.15); }
+.side-nav a {
+  display: block;
+  padding: 0.8rem 0;
+  color: var(--blush);
+  text-decoration: none;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+.side-nav a:hover { color: var(--rose); padding-left: 0.5rem; }
+
+.sidebar-foot p { margin: 1rem 0 0; font-size: 0.9rem; }
+.sidebar-foot a { color: var(--blush); text-decoration: none; }
+
+.book-btn {
+  display: inline-block;
+  background: var(--rose);
+  color: var(--white);
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  letter-spacing: 0.08em;
+  font-size: 0.9rem;
+}
+.book-btn:hover { background: var(--rose-dark); }
+
+.content { min-width: 0; }
+
+/* ---------- Hero: editorial ---------- */
+.hero {
+  padding: 5rem 4rem 4rem;
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: clamp(2.6rem, 5.5vw, 4.8rem);
+  margin-bottom: 1.5rem;
+}
+.hero h1 em { font-style: italic; color: var(--rose-dark); }
+
+.hero-lead { font-size: 1.1rem; max-width: 30rem; }
+
+.text-link {
+  display: inline-block;
+  margin-top: 1rem;
+  text-decoration: none;
+  border-bottom: 1px solid var(--rose);
+  padding-bottom: 0.2rem;
+  letter-spacing: 0.05em;
+}
+
+.hero-photo { margin: 0; text-align: center; }
+.arch {
+  aspect-ratio: 2 / 3;
+  border-radius: 999px 999px 12px 12px;
+  background: linear-gradient(170deg, #d9b8ae, var(--rose) 55%, #7d5a55);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.arch svg { width: 70%; height: auto; }
+.arch-photo { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 999px 999px 12px 12px; }
+.hero-photo figcaption {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.2rem;
+  margin-top: 0.75rem;
+  color: var(--rose-dark);
+}
+
+/* ---------- Sections ---------- */
+section { scroll-margin-top: 1rem; }
+
+.section-head { margin-bottom: 2.5rem; }
+.section-head h2 { font-size: clamp(2.2rem, 4vw, 3.4rem); margin: 0; }
+
+/* Services */
+.services {
+  background: var(--white);
+  padding: 4.5rem 4rem;
+}
+.price-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+.price-columns h3 {
+  font-style: italic;
+  font-size: 1.8rem;
+  color: var(--rose-dark);
+  margin-bottom: 1rem;
+}
+.price-list { margin: 0; }
+.price-list div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--blush-deep);
+}
+.price-list dt { font-weight: 400; }
+.price-list dd { margin: 0; font-weight: 500; }
+.fine-note { font-size: 0.9rem; color: #7a6664; margin-top: 2rem; }
+
+/* Stylists */
+.stylists { padding: 4.5rem 4rem; }
+.stylist-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+.stylist-row article { text-align: center; }
+.portrait {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  width: min(200px, 70%);
+  margin: 0 auto 1.25rem;
+}
+.p1 { background: radial-gradient(circle at 40% 35%, #f1d9cf, #c9958c 70%); }
+.p2 { background: radial-gradient(circle at 40% 35%, #e3e8dc, var(--sage) 75%); }
+.p3 { background: radial-gradient(circle at 40% 35%, #eadfd6, #b39a8c 75%); }
+.stylist-row h3 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+.stylist-row p { margin: 0; font-size: 0.95rem; }
+
+/* Gallery: offset columns */
+.gallery { background: var(--blush-deep); padding: 4.5rem 4rem; }
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+.tile { aspect-ratio: 3 / 4; border-radius: 4px; }
+.gallery-grid .tile:nth-child(even) { margin-top: 3rem; }
+.t1 { background: linear-gradient(160deg, #e8cfc5, #b9827a); }
+.t2 { background: linear-gradient(200deg, #d6dccf, #8d9a84); }
+.t3 { background: linear-gradient(160deg, #f0e2d6, #c2a48f); }
+.t4 { background: linear-gradient(200deg, #d9b8ae, #6f4c4a); }
+
+/* Visit */
+.visit {
+  padding: 4.5rem 4rem;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 3rem;
+  align-items: center;
+}
+.visit h2 { font-size: clamp(2.2rem, 4vw, 3.4rem); }
+.visit-info {
+  border-left: 1px solid var(--rose);
+  padding-left: 2rem;
+}
+.visit-info p { margin: 0 0 1.25rem; }
+
+/* Footer */
+.site-footer {
+  padding: 1.5rem 4rem;
+  border-top: 1px solid var(--blush-deep);
+  font-size: 0.9rem;
+}
+.site-footer p { margin: 0; }
+
+/* ---------- Tablet: sidebar becomes a top bar ---------- */
+@media (max-width: 980px) {
+  .layout { grid-template-columns: 1fr; }
+
+  .sidebar {
+    position: static;
+    height: auto;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 1.5rem;
+    gap: 1.25rem 2rem;
+  }
+  .logo { font-size: 2rem; }
+  .side-nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+  .side-nav li { border: 0; }
+  .sidebar-foot { display: flex; align-items: center; gap: 1rem; }
+  .sidebar-foot p { margin: 0; }
+
+  .hero, .services, .stylists, .gallery, .visit { padding-left: 2rem; padding-right: 2rem; }
+  .site-footer { padding-left: 2rem; padding-right: 2rem; }
+}
+
+/* ---------- Phone ---------- */
+@media (max-width: 700px) {
+  .sidebar { flex-direction: column; align-items: flex-start; }
+  .hero, .price-columns, .visit { grid-template-columns: 1fr; }
+  .hero { padding-top: 3rem; }
+  .hero-photo { max-width: 280px; margin: 0 auto; }
+  .stylist-row { grid-template-columns: 1fr; gap: 2.5rem; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; }
+  .gallery-grid .tile:nth-child(even) { margin-top: 1.5rem; }
+  .visit-info { border-left: 0; border-top: 1px solid var(--rose); padding: 1.5rem 0 0; }
+  .hero, .services, .stylists, .gallery, .visit { padding-left: 1.25rem; padding-right: 1.25rem; }
+  .site-footer { padding-left: 1.25rem; padding-right: 1.25rem; }
+}

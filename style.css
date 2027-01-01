@@ -37,7 +37,7 @@ body {
     position: sticky;
     top: 0;
     z-index: 2000;
-    border-bottom: 1px solid var(--border);
+    border-bottom: 1px solid var(--border-color);
 }
 
 .nav-container {
@@ -134,10 +134,10 @@ body {
     border: 1px solid var(--border-color);
     border-radius: 8px;
     overflow: hidden;
-   width: 80%;
+   width:100%;
   height: 344px;
-  max-width: 1200px;
-  margin: 69px;
+  max-width: 1000px;
+  margin: 2.5rem auto;
 }
 
 /* Decorative IDE Header Dots */
@@ -172,7 +172,7 @@ body {
     align-items: center;
     gap: 3.5rem;
     padding: 3rem;
-    margin: 0,0,0,0;
+    margin: 0;
 }
 .window-header3
 {
@@ -184,11 +184,18 @@ body {
     gap: 0.5rem;
 }
 
-.projects-grid3 {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Places cards in a row */
-  gap: 20px;                                                  /* Space between cards */
-  margin-top: 20px;
+.project-card
+{
+    
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.project-card2 {
+
+  border-radius: 8px;
+  padding: 16px;
+                                 
 }
 
 .project-card3 {
@@ -198,9 +205,17 @@ body {
   background: #1e1e1e;                                        /* Dark theme card background */
 }/* project cards img */
 
+.projects-grid3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Places cards in a row */
+  gap: 20px;                                                  /* Space between cards */
+  margin-top: 20px;
+}
+
 .dsl-img ,.bns-img{
-    width: 20%;
-    height: 50%;
+     width: 80px;
+    height: 80px;
+    object-fit: cover;
     border-radius: 50%;
     margin-bottom: 1rem;
 }
@@ -215,65 +230,20 @@ body {
     box-shadow: 0 0 20px var(--lime-glow);
 }
 
-.skill-card{
-    width: 50px;
-    height: 50px;
-    object-fit: contain;
-    margin: 5.5rem 0.5rem 0.5rem 1.5rem;
+.skills-grid {
     display: flex;
-    flex-direction: row;
-    gap: 90px;
+    flex-wrap: wrap;
+    justify-content: center;
     align-items: center;
+    gap: 2rem;
+    padding: 2rem;
 }
 
-/* skill icons */
-.skill-icon1 {
+.skill-icon {
     width: 50px;
     height: 50px;
     object-fit: contain;
-    display: grid;
-    flex-direction: row;
-    gap: 30px;
-    align-items: center;
-   
 }
-
-.skill-icon2 {
-    width: 50px;
-    height: 50px;
-    object-fit: contain;
-    display: grid;
-    flex-direction: row;
-    gap: 30px;
-    align-items: center;
-   
-}
-
-.skill-icon3 {
-    width: 50px;
-    height: 50px;
-    object-fit: contain;
-    margin: 0.5rem 0.5rem 0.5rem 0.5rem;
-    display: grid;
-}
-
-.skill-icon4 {
-    width: 50px;
-    height: 50px;
-    object-fit: contain;
-    margin: 0.5rem 0.5rem 0.5rem 0.5rem;
-    display: grid;
-}
-
-.skill-icon5 {
-    width: 50px;
-    height: 50px;
-    object-fit: contain;
-    margin: 0.5rem 0.5rem 0.5rem 0.5rem;
-    display: grid;
-    
-}
-
 
 .intro-text {
     flex: 1;
@@ -393,24 +363,54 @@ body {
 
 /* Desktop to Mobile adjustment layout template */
 @media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 0.75rem;
+        padding: 1rem;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-section {
+        padding: 4rem 1.25rem;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .main-container {
+        padding: 2rem 1rem;
+    }
+
+    .card-content {
+        flex-direction: column;
+        text-align: center;
+        padding: 1.5rem;
+        gap: 1.5rem;
+    }
+
+    .profile-img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .projects-grid3 {
+        grid-template-columns: 1fr;
+        padding: 1rem;
+    }
+
     .footer-container {
         flex-direction: column;
         align-items: center;
         text-align: center;
-        gap: 3rem;
+        gap: 2.5rem;
     }
-    
-    .footer-links {
-        gap: 3rem;
-    }
-}
 
-/* Responsive Scaling for smaller phone windows */
-@media (max-width: 768px) {
-    .card-content {
-        flex-direction: column;
-        text-align: center;
-        padding: 2rem;
-        gap: 2rem;
+    .footer-links {
+        gap: 2.5rem;
     }
 }

@@ -1,0 +1,291 @@
+/* ==========================================================
+   PETAL & STEM  -  airy, botanical, editorial florist
+   Layout: minimal top nav, ASYMMETRIC hero with a giant background
+   word and organic blob-shaped photos, staggered bouquet columns.
+   ========================================================== */
+
+/* COLORS & FONTS */
+:root {
+  --ivory: #fbf8f3;
+  --sage: #dfe7d8;
+  --leaf: #4f6b4a;
+  --leaf-dark: #384d35;
+  --blush: #f1c9cf;
+  --rose: #c9707f;
+  --butter: #f3dfa2;
+  --ink: #2c2a26;
+  --muted: #6b665e;
+
+  --font-display: "Italiana", "Didot", "Bodoni MT", Georgia, serif;
+  --font-body: "DM Sans", "Segoe UI", Arial, sans-serif;
+}
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.65;
+}
+
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.05; margin-top: 0; }
+a { color: var(--leaf); }
+img { max-width: 100%; display: block; }
+
+.kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--rose);
+  margin: 0 0 1rem;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--leaf);
+  color: var(--ivory);
+  text-decoration: none;
+  padding: 0.85rem 1.8rem;
+  border-radius: 999px;
+  border: 0;
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+.btn:hover { background: var(--leaf-dark); }
+
+/* ---------- Header ---------- */
+.nav-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.logo {
+  font-family: var(--font-display);
+  font-size: 1.9rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+.logo span { color: var(--rose); }
+
+.main-nav ul { list-style: none; display: flex; gap: 2rem; margin: 0; padding: 0; flex-wrap: wrap; }
+.main-nav a { color: var(--ink); text-decoration: none; font-size: 0.95rem; }
+.main-nav a:hover { color: var(--rose); }
+
+/* ---------- Hero: asymmetric editorial ---------- */
+.hero {
+  position: relative;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem 6rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Giant background word */
+.hero-word {
+  position: absolute;
+  left: -1rem;
+  bottom: -1.5rem;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(7rem, 22vw, 19rem);
+  line-height: 0.8;
+  color: var(--sage);
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+.hero-text { position: relative; z-index: 1; padding-bottom: 4rem; }
+.hero h1 { font-size: clamp(2.8rem, 6vw, 5.2rem); margin-bottom: 1.5rem; }
+.hero-lead { font-size: 1.15rem; color: var(--muted); max-width: 28rem; margin-bottom: 2rem; }
+
+.hero-photos {
+  position: relative;
+  z-index: 1;
+  min-height: 480px;
+}
+
+/* Organic blob shapes */
+.blob-main {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 78%;
+  height: 440px;
+  border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%;
+  background: linear-gradient(160deg, var(--blush), var(--rose) 60%, #8e4a57);
+}
+.blob-small {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 42%;
+  height: 220px;
+  border-radius: 45% 55% 40% 60% / 60% 40% 60% 40%;
+  background: linear-gradient(160deg, #f7ecc4, var(--butter) 50%, #cdbb72);
+  border: 8px solid var(--ivory);
+}
+img.blob { object-fit: cover; }
+
+.hero-note {
+  position: absolute;
+  right: 4%;
+  bottom: 6%;
+  margin: 0;
+  background: var(--ivory);
+  border-radius: 50%;
+  width: 140px;
+  height: 140px;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 500;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- Bouquets: staggered ---------- */
+.bouquets { background: var(--sage); padding: 5rem 1.5rem; }
+.section-head { max-width: 1200px; margin: 0 auto 3rem; }
+.section-head h2 { font-size: clamp(2.4rem, 5vw, 4rem); margin: 0; }
+
+.bouquet-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+.bouquet { text-align: center; }
+/* stagger: push even items down */
+.bouquet:nth-child(even) { margin-top: 3.5rem; }
+
+.bouquet-img {
+  aspect-ratio: 3 / 4;
+  border-radius: 200px 200px 16px 16px;
+  margin-bottom: 1.25rem;
+}
+.b1 { background: linear-gradient(180deg, #f6d7dc, #c9707f); }
+.b2 { background: linear-gradient(180deg, #f8ecbf, #d9b64a); }
+.b3 { background: linear-gradient(180deg, #f3dfe6, #b98aa0); }
+.b4 { background: linear-gradient(180deg, #e9f0e2, #7f9a74); }
+
+.bouquet h3 { font-size: 1.7rem; margin-bottom: 0.25rem; }
+.bouquet p { margin: 0 0 0.4rem; color: var(--muted); font-size: 0.95rem; }
+.price { font-weight: 700; color: var(--leaf-dark); }
+
+/* ---------- Occasions ---------- */
+.occasions { padding: 5rem 1.5rem; }
+.occasions-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 3rem;
+  align-items: center;
+}
+.occasions h2 { font-size: clamp(2.4rem, 5vw, 4rem); margin: 0; }
+.occasions ul { list-style: none; margin: 0; padding: 0; }
+.occasions li {
+  display: flex;
+  align-items: baseline;
+  gap: 1.5rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid #e4ddd1;
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 2.6vw, 2rem);
+}
+.occasions li span { font-family: var(--font-body); font-size: 0.85rem; color: var(--rose); font-weight: 700; }
+
+/* ---------- Delivery ---------- */
+.delivery { padding: 0 1.5rem 5rem; }
+.delivery-card {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: var(--leaf);
+  color: var(--ivory);
+  border-radius: 32px;
+  padding: 3.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+.delivery-card .kicker { color: var(--butter); }
+.delivery-card h2 { font-size: clamp(2.2rem, 4.5vw, 3.4rem); }
+
+.order-form {
+  background: var(--ivory);
+  color: var(--ink);
+  border-radius: 20px;
+  padding: 1.75rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.order-form label { display: grid; gap: 0.3rem; font-size: 0.9rem; font-weight: 500; }
+.order-form .full { grid-column: 1 / -1; }
+.order-form input, .order-form textarea {
+  font: inherit;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid #d9d1c3;
+  border-radius: 10px;
+  width: 100%;
+  background: #fff;
+}
+.order-form button { justify-self: start; background: var(--rose); }
+.order-form button:hover { background: #b25c6b; }
+
+/* ---------- Contact ---------- */
+.contact {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+.contact p { margin: 0; }
+
+.site-footer { text-align: center; padding: 1.5rem; border-top: 1px solid #e4ddd1; color: var(--muted); }
+.site-footer p { margin: 0; }
+
+/* ---------- Tablet ---------- */
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero-text { padding-bottom: 1rem; }
+  .bouquet-grid { grid-template-columns: repeat(2, 1fr); gap: 2rem 1.5rem; }
+  .bouquet:nth-child(even) { margin-top: 2rem; }
+  .occasions-inner, .delivery-card { grid-template-columns: 1fr; }
+  .contact { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---------- Phone ---------- */
+@media (max-width: 560px) {
+  .nav-inner { justify-content: center; text-align: center; }
+  .main-nav ul { justify-content: center; gap: 0.5rem 1.25rem; }
+  .hero { padding-top: 2.5rem; padding-bottom: 4rem; }
+  .hero-photos { min-height: 360px; }
+  .blob-main { height: 320px; }
+  .blob-small { height: 160px; }
+  .hero-note { width: 110px; height: 110px; font-size: 0.8rem; }
+  .bouquet-grid { gap: 1.5rem 1rem; }
+  .delivery-card { padding: 2rem 1.25rem; border-radius: 24px; }
+  .order-form { grid-template-columns: 1fr; }
+  .contact { grid-template-columns: 1fr; }
+}

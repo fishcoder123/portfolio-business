@@ -1,0 +1,288 @@
+/* ==========================================================
+   MILLER'S GARAGE  -  rugged, practical auto repair
+   Layout: thin utility bar + nav, full-width dark hero band with
+   a price checklist panel, services as icon rows, stats band.
+   ========================================================== */
+
+/* COLORS & FONTS */
+:root {
+  --navy: #1c2530;
+  --navy-dark: #131a22;
+  --steel: #e9ecef;
+  --steel-dark: #d5dade;
+  --orange: #f26a1b;
+  --orange-dark: #cf5510;
+  --ink: #1f2429;
+  --muted: #5b6570;
+  --white: #ffffff;
+
+  --font-display: "Oswald", "Arial Narrow", Impact, sans-serif;
+  --font-body: "Roboto", "Segoe UI", Arial, sans-serif;
+}
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  line-height: 1.05;
+  margin-top: 0;
+}
+a { color: var(--orange-dark); }
+img, svg { max-width: 100%; }
+
+.btn {
+  display: inline-block;
+  padding: 0.85rem 1.6rem;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  border: 2px solid transparent;
+  cursor: pointer;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%);
+}
+.btn-orange { background: var(--orange); color: var(--white); }
+.btn-orange:hover { background: var(--orange-dark); }
+.btn-line { border-color: var(--white); color: var(--white); }
+.btn-line:hover { background: rgba(255, 255, 255, 0.1); }
+
+/* ---------- Utility bar ---------- */
+.utility-bar { background: var(--orange); color: var(--white); font-size: 0.9rem; font-weight: 500; }
+.utility-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0.4rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.utility-inner p { margin: 0; }
+.utility-bar a { color: var(--white); font-weight: 700; }
+
+/* ---------- Header ---------- */
+.site-header { background: var(--navy); }
+.nav-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--white);
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  text-transform: uppercase;
+}
+.logo strong { color: var(--orange); }
+.logo-box {
+  background: var(--orange);
+  color: var(--white);
+  padding: 0.2rem 0.45rem;
+  font-weight: 700;
+}
+
+.main-nav ul { list-style: none; display: flex; gap: 1.75rem; margin: 0; padding: 0; flex-wrap: wrap; }
+.main-nav a {
+  color: var(--steel);
+  text-decoration: none;
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.main-nav a:hover { color: var(--orange); }
+
+/* ---------- Hero ---------- */
+.hero {
+  background:
+    linear-gradient(rgba(28, 37, 48, 0.92), rgba(28, 37, 48, 0.92)),
+    repeating-linear-gradient(90deg, #2a3542 0 2px, transparent 2px 40px),
+    repeating-linear-gradient(0deg, #2a3542 0 2px, transparent 2px 40px),
+    var(--navy);
+  color: var(--white);
+}
+.hero-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 5rem 1.5rem;
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 3rem;
+  align-items: center;
+}
+.tag {
+  display: inline-block;
+  border-left: 4px solid var(--orange);
+  padding-left: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin: 0 0 1.25rem;
+}
+.hero h1 { font-size: clamp(2.6rem, 6.5vw, 5rem); margin-bottom: 1.25rem; }
+.hero h1 span { color: var(--orange); }
+.hero-lead { font-size: 1.15rem; max-width: 34rem; color: #c9d1d8; }
+.hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; }
+
+.hero-panel {
+  background: var(--white);
+  color: var(--ink);
+  padding: 1.75rem;
+  border-top: 6px solid var(--orange);
+  box-shadow: 10px 10px 0 rgba(0, 0, 0, 0.25);
+}
+.hero-panel h2 { font-size: 1.5rem; margin-bottom: 0.75rem; }
+.hero-panel ul { list-style: none; margin: 0; padding: 0; }
+.hero-panel li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--steel-dark);
+}
+.hero-panel strong { color: var(--orange-dark); white-space: nowrap; }
+
+/* Hazard stripe under hero */
+.hazard {
+  height: 14px;
+  background: repeating-linear-gradient(-45deg, var(--orange) 0 18px, var(--navy-dark) 18px 36px);
+}
+
+/* ---------- Services ---------- */
+.services { max-width: 1180px; margin: 0 auto; padding: 4.5rem 1.5rem; }
+.section-head { margin-bottom: 2rem; }
+.section-head h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 0.25rem; }
+.section-head p { margin: 0; color: var(--muted); }
+
+.service-rows {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 3rem;
+}
+.service-row {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 1.25rem;
+  padding: 1.5rem 0;
+  border-top: 2px solid var(--steel-dark);
+}
+.service-row .icon {
+  grid-row: span 2;
+  width: 56px;
+  height: 56px;
+  background: var(--navy);
+  display: grid;
+  place-items: center;
+}
+.icon svg { width: 30px; height: 30px; fill: none; stroke: var(--orange); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.service-row h3 { font-size: 1.35rem; margin: 0 0 0.25rem; }
+.service-row p { margin: 0; color: var(--muted); }
+
+/* ---------- Why us ---------- */
+.why { background: var(--steel); padding: 3.5rem 1.5rem; }
+.why-inner { max-width: 1180px; margin: 0 auto; }
+.why h2 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); }
+.why-stats {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+.why-stats li { border-left: 5px solid var(--orange); padding-left: 1rem; }
+.why-stats strong { display: block; font-family: var(--font-display); font-size: 2.4rem; line-height: 1; color: var(--navy); }
+.why-stats span { color: var(--muted); }
+
+/* ---------- Reviews ---------- */
+.reviews { max-width: 1180px; margin: 0 auto; padding: 4.5rem 1.5rem; }
+.review-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.review-grid blockquote {
+  margin: 0;
+  background: var(--navy);
+  color: var(--steel);
+  padding: 1.75rem;
+  position: relative;
+}
+.review-grid blockquote::before {
+  content: "\201C";
+  font-family: Georgia, serif;
+  font-size: 4rem;
+  color: var(--orange);
+  line-height: 0.6;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+.review-grid p { margin: 0 0 1rem; }
+.review-grid footer { color: #9fb0bf; font-size: 0.9rem; }
+
+/* ---------- Appointment ---------- */
+.appointment { background: var(--navy-dark); color: var(--white); padding: 4.5rem 1.5rem; }
+.appointment-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 3rem;
+}
+.appointment h2 { font-size: clamp(2rem, 4vw, 3rem); }
+.appointment a { color: var(--orange); }
+
+.appt-form {
+  background: var(--white);
+  color: var(--ink);
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.appt-form label { display: grid; gap: 0.3rem; font-weight: 500; font-size: 0.9rem; }
+.appt-form .full { grid-column: 1 / -1; }
+.appt-form input, .appt-form textarea {
+  font: inherit;
+  padding: 0.65rem 0.75rem;
+  border: 2px solid var(--steel-dark);
+  width: 100%;
+}
+.appt-form input:focus, .appt-form textarea:focus { outline: none; border-color: var(--orange); }
+.appt-form button { justify-self: start; }
+
+.site-footer { background: var(--navy-dark); color: #9fb0bf; text-align: center; padding: 1.25rem; border-top: 1px solid #26313d; }
+.site-footer p { margin: 0; font-size: 0.9rem; }
+
+/* ---------- Tablet & phone ---------- */
+@media (max-width: 900px) {
+  .hero-inner, .appointment-inner { grid-template-columns: 1fr; }
+  .service-rows { grid-template-columns: 1fr; }
+  .why-stats { grid-template-columns: 1fr 1fr; }
+  .review-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 560px) {
+  .utility-inner, .nav-inner { justify-content: center; text-align: center; }
+  .main-nav ul { justify-content: center; gap: 0.5rem 1.25rem; }
+  .hero-inner { padding: 3.5rem 1.25rem; }
+  .appt-form { grid-template-columns: 1fr; padding: 1.5rem; }
+  .why-stats { grid-template-columns: 1fr; }
+}
