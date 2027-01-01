@@ -5,60 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
     <title>Stahl Tech | Full-Stack Web Development</title> 
     <!-- Unified Agency Font Pairing --> 
-    <link href="https://googleapis.com" rel="stylesheet"> 
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="contactstyle.css"> 
 </head> 
 
-<?php
-// 1. Check if the form was submitted via POST
-if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
-    // 2. Capture and sanitize user inputs
-    $name          = filter_var(trim($_POST['name'] ?? ''), FILTER_SANITIZE_FULL_SPECIAL_CHARS);
-    $business_name = filter_var(trim($_POST['business_name'] ?? ''), FILTER_SANITIZE_FULL_SPECIAL_CHARS);
-    $email         = filter_var(trim($_POST['email'] ?? ''), FILTER_SANITIZE_EMAIL);
-    $website       = filter_var(trim($_POST['website'] ?? ''), FILTER_SANITIZE_URL);
-    $service_tier  = filter_var(trim($_POST['service_tier'] ?? ''), FILTER_SANITIZE_FULL_SPECIAL_CHARS);
-    $message       = filter_var(trim($_POST['message'] ?? ''), FILTER_SANITIZE_FULL_SPECIAL_CHARS);
-
-    // 3. Validate required fields
-    if (empty($name) || empty($email) || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
-        http_response_code(400);
-        echo "Please complete all required fields correctly.";
-        exit;
-    }
-
-    // 4. Construct email message recipient & headers
-    $to      = "your-email@stahltech.com"; // <-- Replace with your real email address
-    $subject = "New Project Request from " . $name;
-
-    $email_body = "You have received a new contact submission:\n\n";
-    $email_body .= "Name: " . $name . "\n";
-    $email_body .= "Business/Store Name: " . $business_name . "\n";
-    $email_body .= "Email: " . $email . "\n";
-    $email_body .= "Current Website: " . $website . "\n";
-    $email_body .= "Service Tier Selected: " . $service_tier . "\n\n";
-    $email_body .= "Business Goals & System Needs:\n" . $message . "\n";
-
-    $headers = "From: webmaster@stahltech.com\r\n";
-    $headers .= "Reply-To: " . $email . "\r\n";
-    $headers .= "X-Mailer: PHP/" . phpversion();
-
-    // 5. Send the email and provide feedback
-    if (mail($to, $subject, $email_body, $headers)) {
-        // Redirect or display success message
-        echo "Thank you! Your project request has been submitted.";
-    } else {
-        http_response_code(500);
-        echo "Server error: Unable to send your message. Please try again later.";
-    }
-
-} else {
-    // Return 403 Forbidden if accessed directly without POST
-    http_response_code(403);
-    echo "There was a problem with your submission, please try again.";
-}
-?>
 <body> 
 
     <!-- 1. Header Navigation Bar --> 
@@ -99,7 +50,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                 <!-- Layer 1 --> 
                 <div class="service-card"> 
                     <div class="card-icon">&lt; website build /&gt;</div> 
-                    <h3><u>benefits</u></h3> 
+                    <h3>benefits</h3> 
                     <p>I offer full-service web design for $100 to help businesses establish a stronger online presence. From initial concept to a launch-ready site, I manage the entire build—delivering a custom, mobile-friendly website tailored to your brand and aesthetic.</p> 
                 </div> 
                 <!-- Layer 2 --> 
@@ -112,48 +63,195 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                 <div class="service-card"> 
                     <div class="card-icon">[ complete makeover ]</div> 
                     <h3><u>benefits</u></h3> 
-                    <p>"I offer comprehensive website redesign and optimization services at a rate of $25 hour to help your business stand out in the digital landscape. My approach combines modern design principles with technical excellence to create a visually stunning and high-performing online presence that drives results. Whether you need a visual overhaul or enhanced performance, I provide transparent hourly pricing to deliver measurable improvements for your brand."</p>
+                    <p>"I offer comprehensive website redesign and optimization services at a rate of $25 per hour to help your business stand out in the digital landscape. My approach combines modern design principles with technical excellence to create a visually stunning and high-performing online presence that drives results. Whether you need a visual overhaul or enhanced performance, I provide transparent hourly pricing to deliver measurable improvements for your brand."</p>
                     
+<div class="table-wrap">
 <table class="pricing-table">
   <thead class="pricing-header">
     <tr>
       <th>Project</th>
       <th>Typical scope</th>
-      <td>Max hours</td>
-      <td>Max cost (25/hr)</td>
-      <td>Target Timeline</td>
+      <th>Max hours</th>
+      <th>Max cost ($25/hr)</th>
+      <th>Target Timeline</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <th>Landing Page</th>
-      <th>Layout cleanup, mobile fixes, load-speed optimization</th>
+      <td>Layout cleanup, mobile fixes, load-speed optimization</td>
       <td>Up to 10 hrs</td>
       <td>$250 max</td>
       <td>3–5 days</td>
     </tr>
     <tr>
       <th>Standard Website Redesign</th>
-      <th>Full visual refresh (up to 5 pages), mobile-ready, basic SEO</th>
+      <td>Full visual refresh (up to 5 pages), mobile-ready, basic SEO</td>
       <td>Up to 25 hrs</td>
       <td>$625 max</td>
       <td>1–2 weeks</td>
     </tr>
     <tr>
       <th>Full Redesign + Optimization</th>
-      <th>Custom multi-page overhaul, performance tuning, forms/integrations</th>
+      <td>Custom multi-page overhaul, performance tuning, forms/integrations</td>
       <td>Up to 40 hrs</td>
       <td>$1,000 max</td>
       <td>2–3 weeks</td>
     </tr>
   </tbody>
 </table>
+</div>
                 </div> 
             </div> 
         </section> 
 
         <!-- 4. Client Intake / Business Contact Form Section --> 
         <section id="contact" class="contact-section"> 
+            <!-- Template folder: click the folder button to show or hide the designs -->
+            <div class="template-folder" id="template-folder">
+                <button type="button" class="folder-toggle" id="folder-toggle" aria-expanded="false" aria-controls="folder-contents">
+                    <span class="folder-tab">templates/</span>
+                    <span class="folder-body">
+                        <!-- Decorative papers that rise up when the folder opens -->
+                        <span class="folder-papers" aria-hidden="true">
+                            <span class="folder-paper"></span>
+                            <span class="folder-paper"></span>
+                            <span class="folder-paper"></span>
+                        </span>
+                        <span class="folder-front">
+                            <span class="folder-icon" aria-hidden="true"></span>
+                            <span class="folder-heading">
+                                <span class="folder-title">Browse Website Templates</span>
+                                <span class="folder-description">10 starter designs for your business</span>
+                            </span>
+                            <span class="folder-action">
+                                <span class="folder-open-label">Open Folder</span>
+                                <span class="folder-close-label">Close Folder</span>
+                            </span>
+                        </span>
+                    </span>
+                </button>
+
+                <!-- hidden keeps these cards out of view until the folder is opened -->
+                <div class="folder-contents" id="folder-contents" hidden>
+                    <div class="folder-contents-header">
+                        <span>templates/ &mdash; 10 items</span>
+                    </div>
+                    <div class="folder-grid">
+                    <article class="folder-card">
+                        <img src="img/templates/auto-repair.jpg" alt="Miller&#x27;s Garage homepage preview" width="800" height="500" loading="lazy">
+                        <div class="folder-card-info">
+                            <span class="folder-card-type">Auto Repair</span>
+                            <h3>Miller&#x27;s Garage</h3>
+                            <div class="folder-card-actions">
+                                <a class="folder-demo" href="templates/auto-repair/index.html" target="_blank" rel="noopener noreferrer" aria-label="View Demo: Miller&#x27;s Garage (opens in a new tab)">View Demo</a>
+                                <button type="button" class="folder-use" data-template="Auto Repair - Miller&#x27;s Garage" aria-pressed="false" aria-label="Use This Design: Miller&#x27;s Garage">Use This Design</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="folder-card">
+                        <img src="img/templates/bakery.jpg" alt="Honey Crumb Bakery homepage preview" width="800" height="500" loading="lazy">
+                        <div class="folder-card-info">
+                            <span class="folder-card-type">Bakery</span>
+                            <h3>Honey Crumb Bakery</h3>
+                            <div class="folder-card-actions">
+                                <a class="folder-demo" href="templates/bakery/index.html" target="_blank" rel="noopener noreferrer" aria-label="View Demo: Honey Crumb Bakery (opens in a new tab)">View Demo</a>
+                                <button type="button" class="folder-use" data-template="Bakery - Honey Crumb Bakery" aria-pressed="false" aria-label="Use This Design: Honey Crumb Bakery">Use This Design</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="folder-card">
+                        <img src="img/templates/barber-shop.jpg" alt="Corner Chair Barbershop homepage preview" width="800" height="500" loading="lazy">
+                        <div class="folder-card-info">
+                            <span class="folder-card-type">Barber Shop</span>
+                            <h3>Corner Chair Barbershop</h3>
+                            <div class="folder-card-actions">
+                                <a class="folder-demo" href="templates/barber-shop/index.html" target="_blank" rel="noopener noreferrer" aria-label="View Demo: Corner Chair Barbershop (opens in a new tab)">View Demo</a>
+                                <button type="button" class="folder-use" data-template="Barber Shop - Corner Chair Barbershop" aria-pressed="false" aria-label="Use This Design: Corner Chair Barbershop">Use This Design</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="folder-card">
+                        <img src="img/templates/boutique.jpg" alt="Marigold &amp; Thread homepage preview" width="800" height="500" loading="lazy">
+                        <div class="folder-card-info">
+                            <span class="folder-card-type">Boutique</span>
+                            <h3>Marigold &amp; Thread</h3>
+                            <div class="folder-card-actions">
+                                <a class="folder-demo" href="templates/boutique/index.html" target="_blank" rel="noopener noreferrer" aria-label="View Demo: Marigold &amp; Thread (opens in a new tab)">View Demo</a>
+                                <button type="button" class="folder-use" data-template="Boutique - Marigold &amp; Thread" aria-pressed="false" aria-label="Use This Design: Marigold &amp; Thread">Use This Design</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="folder-card">
+                        <img src="img/templates/diner.jpg" alt="Sunny Side Diner homepage preview" width="800" height="500" loading="lazy">
+                        <div class="folder-card-info">
+                            <span class="folder-card-type">Diner</span>
+                            <h3>Sunny Side Diner</h3>
+                            <div class="folder-card-actions">
+                                <a class="folder-demo" href="templates/diner/index.html" target="_blank" rel="noopener noreferrer" aria-label="View Demo: Sunny Side Diner (opens in a new tab)">View Demo</a>
+                                <button type="button" class="folder-use" data-template="Diner - Sunny Side Diner" aria-pressed="false" aria-label="Use This Design: Sunny Side Diner">Use This Design</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="folder-card">
+                        <img src="img/templates/florist.jpg" alt="Petal &amp; Stem homepage preview" width="800" height="500" loading="lazy">
+                        <div class="folder-card-info">
+                            <span class="folder-card-type">Florist</span>
+                            <h3>Petal &amp; Stem</h3>
+                            <div class="folder-card-actions">
+                                <a class="folder-demo" href="templates/florist/index.html" target="_blank" rel="noopener noreferrer" aria-label="View Demo: Petal &amp; Stem (opens in a new tab)">View Demo</a>
+                                <button type="button" class="folder-use" data-template="Florist - Petal &amp; Stem" aria-pressed="false" aria-label="Use This Design: Petal &amp; Stem">Use This Design</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="folder-card">
+                        <img src="img/templates/food-truck.jpg" alt="Rolling Smoke BBQ homepage preview" width="800" height="500" loading="lazy">
+                        <div class="folder-card-info">
+                            <span class="folder-card-type">Food Truck</span>
+                            <h3>Rolling Smoke BBQ</h3>
+                            <div class="folder-card-actions">
+                                <a class="folder-demo" href="templates/food-truck/index.html" target="_blank" rel="noopener noreferrer" aria-label="View Demo: Rolling Smoke BBQ (opens in a new tab)">View Demo</a>
+                                <button type="button" class="folder-use" data-template="Food Truck - Rolling Smoke BBQ" aria-pressed="false" aria-label="Use This Design: Rolling Smoke BBQ">Use This Design</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="folder-card">
+                        <img src="img/templates/hair-salon.jpg" alt="Willow &amp; Bloom Hair Studio homepage preview" width="800" height="500" loading="lazy">
+                        <div class="folder-card-info">
+                            <span class="folder-card-type">Hair Salon</span>
+                            <h3>Willow &amp; Bloom Hair Studio</h3>
+                            <div class="folder-card-actions">
+                                <a class="folder-demo" href="templates/hair-salon/index.html" target="_blank" rel="noopener noreferrer" aria-label="View Demo: Willow &amp; Bloom Hair Studio (opens in a new tab)">View Demo</a>
+                                <button type="button" class="folder-use" data-template="Hair Salon - Willow &amp; Bloom Hair Studio" aria-pressed="false" aria-label="Use This Design: Willow &amp; Bloom Hair Studio">Use This Design</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="folder-card">
+                        <img src="img/templates/hardware-store.jpg" alt="Oak Street Hardware &amp; General Store homepage preview" width="800" height="500" loading="lazy">
+                        <div class="folder-card-info">
+                            <span class="folder-card-type">Hardware Store</span>
+                            <h3>Oak Street Hardware &amp; General Store</h3>
+                            <div class="folder-card-actions">
+                                <a class="folder-demo" href="templates/hardware-store/index.html" target="_blank" rel="noopener noreferrer" aria-label="View Demo: Oak Street Hardware &amp; General Store (opens in a new tab)">View Demo</a>
+                                <button type="button" class="folder-use" data-template="Hardware Store - Oak Street Hardware &amp; General Store" aria-pressed="false" aria-label="Use This Design: Oak Street Hardware &amp; General Store">Use This Design</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="folder-card">
+                        <img src="img/templates/tattoo-shop.jpg" alt="Iron Moth Tattoo homepage preview" width="800" height="500" loading="lazy">
+                        <div class="folder-card-info">
+                            <span class="folder-card-type">Tattoo Shop</span>
+                            <h3>Iron Moth Tattoo</h3>
+                            <div class="folder-card-actions">
+                                <a class="folder-demo" href="templates/tattoo-shop/index.html" target="_blank" rel="noopener noreferrer" aria-label="View Demo: Iron Moth Tattoo (opens in a new tab)">View Demo</a>
+                                <button type="button" class="folder-use" data-template="Tattoo Shop - Iron Moth Tattoo" aria-pressed="false" aria-label="Use This Design: Iron Moth Tattoo">Use This Design</button>
+                            </div>
+                        </div>
+                    </article>
+                    </div>
+                </div>
+            </div>
+
             <div class="contact-card"> 
                 <!-- Simulated IDE Window Header --> 
                 <div class="form-window-header"> 
@@ -174,19 +272,19 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                     </div> 
 
                     <!-- The Business Intake Form with Tiered Pricing --> 
-                    <form action="#" method="POST" class="intake-form"> 
+                    <form action="Contact.php" method="POST" class="intake-form"> 
                         <div class="form-grid"> 
                             <div class="input-group"> 
                                 <label for="client-name">Your Name</label> 
                                 <input type="text" id="client-name" name="name" placeholder="John Doe" required> 
                             </div> 
                             <div class="input-group"> 
-                                <label for="business-name">Business / Store Name</label> 
-                                <input type="text" id="business-name" name="business" placeholder="Main Street Bakery LLC" required> 
+                                <label for="business_name">Business / Store Name</label> 
+                                <input type="text" id="business_name" name="business" placeholder="Main Street Bakery LLC" required> 
                             </div> 
                             <div class="input-group"> 
-                                <label for="client-email">Business Email</label> 
-                                <input type="email" id="client-email" name="email" placeholder="john@yourstore.com" required> 
+                                <label for="client_email">Business Email</label> 
+                                <input type="email" id="client_email" name="email" placeholder="john@yourstore.com" required> 
                             </div> 
                             <div class="input-group"> 
                                 <label for="current-site">Current Website (If any)</label> 
@@ -194,7 +292,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                             </div> 
                             <div class="input-group full-width"> 
                                 <label for="project-type">Select Your Service & Tier</label> 
-                                <select id="project-type" name="project_type" required> 
+                                <select id="project-type" name="service_tier" required> 
                                     <option value="" disabled selected>Select service package...</option> 
                                     <option value="free-build">1. Core Website Build ($0 Down / Free Build)</option> 
                                     <option value="hosting">2. Managed Cloud Hosting & Maintenance ($300/mo)</option> 
@@ -202,12 +300,29 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                                     <option value="troubleshoot">4. Emergency Troubleshooting & Technical Fix ($75/hr)</option> 
                                 </select> 
                             </div> 
+                            <div class="input-group full-width">
+                                <label for="template-choice">Which design do you like? (optional)</label>
+                                <select id="template-choice" name="template_choice">
+                                    <option value="Not sure yet" selected>Not sure yet</option>
+                                    <option value="Auto Repair - Miller&#x27;s Garage">Auto Repair - Miller&#x27;s Garage</option>
+                                    <option value="Bakery - Honey Crumb Bakery">Bakery - Honey Crumb Bakery</option>
+                                    <option value="Barber Shop - Corner Chair Barbershop">Barber Shop - Corner Chair Barbershop</option>
+                                    <option value="Boutique - Marigold &amp; Thread">Boutique - Marigold &amp; Thread</option>
+                                    <option value="Diner - Sunny Side Diner">Diner - Sunny Side Diner</option>
+                                    <option value="Florist - Petal &amp; Stem">Florist - Petal &amp; Stem</option>
+                                    <option value="Food Truck - Rolling Smoke BBQ">Food Truck - Rolling Smoke BBQ</option>
+                                    <option value="Hair Salon - Willow &amp; Bloom Hair Studio">Hair Salon - Willow &amp; Bloom Hair Studio</option>
+                                    <option value="Hardware Store - Oak Street Hardware &amp; General Store">Hardware Store - Oak Street Hardware &amp; General Store</option>
+                                    <option value="Tattoo Shop - Iron Moth Tattoo">Tattoo Shop - Iron Moth Tattoo</option>
+                                    <option value="Something custom">Something custom</option>
+                                </select>
+                            </div>
                             <div class="input-group full-width"> 
                                 <label for="project-desc">Tell us about your business goals & system needs</label> 
                                 <textarea id="project-desc" name="description" rows="5" placeholder="Please provide your store parameters or describe the exact technical errors you need troubleshooting..." required></textarea> 
                             </div> 
                             <div class="form-actions full-width"> 
-                                <button type="submit" class="btn-submit">submit request</button> 
+                                <button type="submit" class="btn-submit">Submit Request</button> 
                             </div> 
                         </div> 
                     </form> 
@@ -240,5 +355,6 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             </div> 
         </div> 
     </footer> 
+    <script src="templates.js"></script>
 </body> 
 </html>

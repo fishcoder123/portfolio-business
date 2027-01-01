@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miller's Garage | Honest Auto Repair</title>
+  <meta name="description" content="Family-owned auto repair shop for brakes, oil changes, diagnostics, and engine repair.">
+
+  <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== UTILITY BAR: hours + phone ===== -->
+  <div class="utility-bar">
+    <div class="utility-inner">
+      <p>Mon &ndash; Fri 7:30 AM &ndash; 6 PM &middot; Sat 8 AM &ndash; 1 PM</p>
+      <!-- CUSTOMIZE -->
+      <p><a href="tel:+15555550119">Call (555) 555-0119</a></p>
+    </div>
+  </div>
+
+  <!-- ===== MAIN NAV ===== -->
+  <header class="site-header">
+    <div class="nav-inner">
+      <!-- CUSTOMIZE: shop name -->
+      <a class="logo" href="#top"><span class="logo-box">MG</span> Miller's <strong>Garage</strong></a>
+      <nav class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why">Why Us</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#appointment">Appointment</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO: full-width dark band, text left, service checklist right ===== -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <p class="tag">Family owned &middot; ASE certified techs</p>
+          <h1>Honest repairs.<br>Fair prices.<br><span>Done right.</span></h1>
+          <p class="hero-lead">From oil changes to engine work, we explain what's wrong, what it costs, and only fix what needs fixing.</p>
+          <div class="hero-actions">
+            <a class="btn btn-orange" href="#appointment">Book an Appointment</a>
+            <a class="btn btn-line" href="#services">Our Services</a>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <h2>Most requested</h2>
+          <ul>
+            <li><span>Oil &amp; Filter Change</span><strong>from $45</strong></li>
+            <li><span>Brake Inspection</span><strong>Free</strong></li>
+            <li><span>Check Engine Diagnostic</span><strong>$89</strong></li>
+            <li><span>Tire Rotation</span><strong>$25</strong></li>
+            <li><span>Battery Test</span><strong>Free</strong></li>
+          </ul>
+        </div>
+      </div>
+      <div class="hazard" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===== SERVICES: rows with icons ===== -->
+    <section class="services" id="services">
+      <div class="section-head">
+        <h2>Services</h2>
+        <p>We work on most makes and models, foreign and domestic.</p>
+      </div>
+
+      <div class="service-rows">
+        <article class="service-row">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>
+          </span>
+          <h3>Engine &amp; Diagnostics</h3>
+          <p>Check engine lights, overheating, rough idling, and full engine repair.</p>
+        </article>
+        <article class="service-row">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>
+          </span>
+          <h3>Brakes</h3>
+          <p>Pads, rotors, brake fluid, and free brake inspections.</p>
+        </article>
+        <article class="service-row">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>
+          </span>
+          <h3>Oil Changes</h3>
+          <p>Conventional, synthetic blend, and full synthetic with multi-point check.</p>
+        </article>
+        <article class="service-row">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="11" rx="2"/><path d="M21 10h1v5h-1M7 7V5h3v2M14 7V5h3v2"/></svg>
+          </span>
+          <h3>Batteries &amp; Electrical</h3>
+          <p>Battery testing and replacement, alternators, starters, and lights.</p>
+        </article>
+        <article class="service-row">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2v20M4 7l16 10M20 7L4 17"/></svg>
+          </span>
+          <h3>A/C &amp; Heating</h3>
+          <p>A/C recharge, leak checks, heaters, and cabin filters.</p>
+        </article>
+        <article class="service-row">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/></svg>
+          </span>
+          <h3>Tires &amp; Alignment</h3>
+          <p>Rotation, balancing, flat repair, and wheel alignment.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== WHY US: stats band ===== -->
+    <section class="why" id="why">
+      <div class="why-inner">
+        <h2>Why drivers trust us</h2>
+        <ul class="why-stats">
+          <li><strong>30+</strong><span>Years in business</span></li>
+          <li><strong>12 mo</strong><span>Warranty on parts &amp; labor</span></li>
+          <li><strong>$0</strong><span>Surprise charges</span></li>
+          <li><strong>Same day</strong><span>Service on most repairs</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section class="reviews" id="reviews">
+      <div class="section-head">
+        <h2>What customers say</h2>
+      </div>
+      <div class="review-grid">
+        <blockquote><p>&ldquo;They showed me the worn part instead of just telling me about it. That's why I keep coming back.&rdquo;</p><footer>&ndash; Customer name</footer></blockquote>
+        <blockquote><p>&ldquo;Fair quote, finished on time, and my car runs great.&rdquo;</p><footer>&ndash; Customer name</footer></blockquote>
+        <blockquote><p>&ldquo;Friendly folks who treat you like a neighbor.&rdquo;</p><footer>&ndash; Customer name</footer></blockquote>
+      </div>
+    </section>
+
+    <!-- ===== APPOINTMENT ===== -->
+    <section class="appointment" id="appointment">
+      <div class="appointment-inner">
+        <div>
+          <h2>Request an appointment</h2>
+          <p>Tell us about your vehicle and we'll call you back to confirm a time.</p>
+          <p><strong>Shop:</strong> 900 Industrial Road, Your Town, ST 00000</p>
+          <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+        </div>
+
+        <!-- This form does not send anything yet. Connect it to a form handler
+             (for example Formspree, or your own PHP script) by setting action="" and method="post". -->
+        <form class="appt-form" action="#" method="post">
+          <label>Name <input type="text" name="name" required></label>
+          <label>Phone <input type="tel" name="phone" placeholder="(555) 555-0100"></label>
+          <label>Vehicle (year, make, model) <input type="text" name="vehicle"></label>
+          <label>Preferred day <input type="date" name="day"></label>
+          <label class="full">What's going on? <textarea name="issue" rows="3"></textarea></label>
+          <button class="btn btn-orange" type="submit">Send Request</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Miller's Garage &middot; Honest auto repair</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petal &amp; Stem | Neighborhood Florist</title>
+  <meta name="description" content="Independent florist for everyday bouquets, weddings, and same-day local delivery.">
+
+  <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== MINIMAL TOP NAV ===== -->
+  <header class="site-header">
+    <div class="nav-inner">
+      <!-- CUSTOMIZE: shop name -->
+      <a class="logo" href="#top">Petal <span>&amp;</span> Stem</a>
+      <nav class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="#bouquets">Bouquets</a></li>
+          <li><a href="#occasions">Occasions</a></li>
+          <li><a href="#delivery">Delivery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== ASYMMETRIC EDITORIAL HERO ===== -->
+    <section class="hero">
+      <p class="hero-word" aria-hidden="true">blooms</p>
+
+      <div class="hero-text">
+        <p class="kicker">Neighborhood florist</p>
+        <h1>Flowers for the everyday and the unforgettable.</h1>
+        <p class="hero-lead">Hand-tied bouquets made fresh each morning from seasonal blooms.</p>
+        <a class="btn" href="#bouquets">Shop Bouquets</a>
+      </div>
+
+      <div class="hero-photos">
+        <!-- PLACEHOLDERS. Replace each <div class="blob ..."> with:
+             <img class="blob" src="img/bouquet.jpg" alt="Bouquet of seasonal flowers"> -->
+        <div class="blob blob-main" role="img" aria-label="Placeholder photo of a bouquet"></div>
+        <div class="blob blob-small" role="img" aria-label="Placeholder photo of flowers"></div>
+        <p class="hero-note">Same-day delivery<br>within 10 miles</p>
+      </div>
+    </section>
+
+    <!-- ===== BOUQUETS: staggered columns ===== -->
+    <section class="bouquets" id="bouquets">
+      <div class="section-head">
+        <p class="kicker">Our bouquets</p>
+        <h2>Seasonal favorites</h2>
+      </div>
+
+      <div class="bouquet-grid">
+        <article class="bouquet">
+          <!-- PLACEHOLDER. Replace <div class="bouquet-img ..."> with <img class="bouquet-img" src="..." alt="..."> -->
+          <div class="bouquet-img b1" role="img" aria-label="Placeholder bouquet photo"></div>
+          <h3>Garden Gathered</h3>
+          <p>Roses, ranunculus, and greenery.</p>
+          <span class="price">$45</span>
+        </article>
+        <article class="bouquet">
+          <div class="bouquet-img b2" role="img" aria-label="Placeholder bouquet photo"></div>
+          <h3>Sunny Market</h3>
+          <p>Sunflowers, daisies, and wildflowers.</p>
+          <span class="price">$38</span>
+        </article>
+        <article class="bouquet">
+          <div class="bouquet-img b3" role="img" aria-label="Placeholder bouquet photo"></div>
+          <h3>Blush Romance</h3>
+          <p>Pink peonies, tulips, and eucalyptus.</p>
+          <span class="price">$65</span>
+        </article>
+        <article class="bouquet">
+          <div class="bouquet-img b4" role="img" aria-label="Placeholder bouquet photo"></div>
+          <h3>Little Joy</h3>
+          <p>A petite posy, perfect for a desk.</p>
+          <span class="price">$25</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== OCCASIONS: horizontal list ===== -->
+    <section class="occasions" id="occasions">
+      <div class="occasions-inner">
+        <h2>For every occasion</h2>
+        <ul>
+          <li><span>01</span> Weddings &amp; elopements</li>
+          <li><span>02</span> Birthdays &amp; anniversaries</li>
+          <li><span>03</span> Sympathy &amp; memorials</li>
+          <li><span>04</span> Weekly office flowers</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== DELIVERY ===== -->
+    <section class="delivery" id="delivery">
+      <div class="delivery-card">
+        <div>
+          <p class="kicker">Local delivery</p>
+          <h2>Order by noon for same-day delivery</h2>
+          <p>We deliver Monday through Saturday within 10 miles of the shop. Delivery is $8, free on orders over $75.</p>
+        </div>
+        <!-- This form does not send anything yet. Connect it to a form handler
+             (for example Formspree, or your own PHP script) by setting action="" and method="post". -->
+        <form class="order-form" action="#" method="post">
+          <label>Your name <input type="text" name="name" required></label>
+          <label>Email <input type="email" name="email" placeholder="you@example.com" required></label>
+          <label class="full">Bouquet &amp; delivery details <textarea name="details" rows="3" placeholder="Which bouquet, delivery date, and address"></textarea></label>
+          <button class="btn" type="submit">Send Order Request</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+      <!-- CUSTOMIZE -->
+      <p><strong>Petal &amp; Stem</strong><br>9 Garden Lane, Your Town, ST 00000</p>
+      <p><strong>Hours</strong><br>Mon &ndash; Sat: 9 AM &ndash; 6 PM<br>Sunday: 10 AM &ndash; 2 PM</p>
+      <p><strong>Say hello</strong><br><a href="tel:+15555550174">(555) 555-0174</a><br><a href="mailto:hello@example.com">hello@example.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Petal &amp; Stem</p>
+  </footer>
+
+</body>
+</html>

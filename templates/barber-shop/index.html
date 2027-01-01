@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corner Chair Barbershop | Classic Cuts &amp; Shaves</title>
+  <meta name="description" content="Neighborhood barbershop for classic cuts, fades, beard trims, and hot towel shaves.">
+
+  <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== SPLIT LAYOUT: left panel stays put, right side scrolls ===== -->
+  <div class="split">
+
+    <header class="panel">
+      <div class="pole" aria-hidden="true"></div>
+
+      <div class="panel-inner">
+        <!-- CUSTOMIZE: shop name -->
+        <a class="logo" href="#top">Corner<br>Chair<span>Barbershop</span></a>
+
+        <nav class="panel-nav" aria-label="Main">
+          <ul>
+            <li><a href="#services">Services &amp; Prices</a></li>
+            <li><a href="#about">About the Shop</a></li>
+            <li><a href="#visit">Hours &amp; Location</a></li>
+          </ul>
+        </nav>
+
+        <div class="panel-contact">
+          <!-- CUSTOMIZE -->
+          <p>Walk-ins welcome</p>
+          <p><a href="tel:+15555550131">(555) 555-0131</a></p>
+        </div>
+      </div>
+    </header>
+
+    <main class="main" id="top">
+
+      <!-- HERO -->
+      <section class="hero">
+        <p class="kicker">Est. 1998 &middot; Neighborhood barbershop</p>
+        <h1>Sharp cuts.<br>Good conversation.</h1>
+        <p class="hero-lead">Classic cuts, skin fades, beard trims, and hot towel shaves from barbers who know your name.</p>
+        <a class="btn" href="#visit">Plan Your Visit</a>
+
+        <!-- PLACEHOLDER PHOTO. To use a real photo, replace this <div> with:
+             <img class="hero-photo" src="img/shop.jpg" alt="Inside the barbershop"> -->
+        <div class="hero-photo" role="img" aria-label="Placeholder photo of the barbershop interior">
+          <svg viewBox="0 0 600 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="600" height="220" fill="#d8c7a8"/>
+            <rect x="40" y="30" width="150" height="190" rx="70" fill="#1f3b34"/>
+            <rect x="55" y="45" width="120" height="175" rx="58" fill="#9fb7c9"/>
+            <rect x="230" y="120" width="120" height="100" rx="8" fill="#7a2e2a"/>
+            <rect x="250" y="70" width="80" height="60" rx="30" fill="#7a2e2a"/>
+            <rect x="400" y="120" width="120" height="100" rx="8" fill="#7a2e2a"/>
+            <rect x="420" y="70" width="80" height="60" rx="30" fill="#7a2e2a"/>
+            <rect x="0" y="200" width="600" height="20" fill="#3b2a1e"/>
+          </svg>
+        </div>
+      </section>
+
+      <!-- SERVICES: numbered list -->
+      <section class="services" id="services">
+        <h2>Services &amp; Prices</h2>
+        <ol class="service-list">
+          <li><span class="num">01</span><div><h3>Classic Haircut</h3><p>Consultation, cut, and style.</p></div><span class="price">$28</span></li>
+          <li><span class="num">02</span><div><h3>Skin Fade</h3><p>Bald, low, mid, or high fade.</p></div><span class="price">$32</span></li>
+          <li><span class="num">03</span><div><h3>Beard Trim</h3><p>Shaped, lined up, and oiled.</p></div><span class="price">$18</span></li>
+          <li><span class="num">04</span><div><h3>Cut &amp; Beard Combo</h3><p>Our most popular service.</p></div><span class="price">$42</span></li>
+          <li><span class="num">05</span><div><h3>Hot Towel Shave</h3><p>Straight razor shave with hot towels.</p></div><span class="price">$35</span></li>
+          <li><span class="num">06</span><div><h3>Kids' Cut (12 &amp; under)</h3><p>Patient barbers, fun chairs.</p></div><span class="price">$20</span></li>
+        </ol>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="about" id="about">
+        <div class="about-text">
+          <h2>About the shop</h2>
+          <p>Corner Chair opened on the corner of 5th and Main and has been cutting hair for the neighborhood ever since. Three chairs, good music, and no rush.</p>
+        </div>
+        <ul class="stats">
+          <li><strong>25+</strong><span>Years open</span></li>
+          <li><strong>3</strong><span>Barber chairs</span></li>
+          <li><strong>4.9</strong><span>Average rating</span></li>
+        </ul>
+      </section>
+
+      <!-- VISIT -->
+      <section class="visit" id="visit">
+        <h2>Hours &amp; Location</h2>
+        <div class="visit-grid">
+          <table class="hours">
+            <tr><th scope="row">Tuesday &ndash; Friday</th><td>9 AM &ndash; 6 PM</td></tr>
+            <tr><th scope="row">Saturday</th><td>8 AM &ndash; 4 PM</td></tr>
+            <tr><th scope="row">Sunday &amp; Monday</th><td>Closed</td></tr>
+          </table>
+          <div>
+            <!-- CUSTOMIZE -->
+            <p><strong>Find us</strong><br>500 Main Street<br>Your Town, ST 00000</p>
+            <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>&copy; 2026 Corner Chair Barbershop</p>
+      </footer>
+    </main>
+  </div>
+
+</body>
+</html>

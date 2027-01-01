@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunny Side Diner | Breakfast &amp; Lunch</title>
+  <meta name="description" content="A family-owned diner serving breakfast and lunch since 1987.">
+
+  <!-- FONTS: Google Fonts. If you are offline, the fallback fonts in style.css are used. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Pacifico&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== TOP BAR: logo + navigation ===== -->
+  <header class="site-header">
+    <div class="topbar">
+      <!-- CUSTOMIZE: business name -->
+      <a class="logo" href="#top">Sunny Side <span>Diner</span></a>
+      <nav class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#specials">Specials</a></li>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+      </nav>
+      <!-- CUSTOMIZE: phone number -->
+      <a class="call-btn" href="tel:+15555550142">(555) 555-0142</a>
+    </div>
+    <div class="checker" aria-hidden="true"></div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO: big retro sign + "plate" photo ===== -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="hero-script">Family owned since 1987</p>
+        <h1>Good food,<br>hot coffee,<br><span>friendly faces.</span></h1>
+        <p class="hero-lead">Scratch-made pancakes, bottomless coffee, and the best pie in town. Pull up a stool.</p>
+        <div class="hero-actions">
+          <a class="btn btn-red" href="#menu">See the Menu</a>
+          <a class="btn btn-outline" href="#visit">Hours &amp; Directions</a>
+        </div>
+      </div>
+
+      <div class="hero-plate">
+        <!-- PLACEHOLDER PHOTO. To use a real photo, replace this whole <div class="plate">...</div> with:
+             <img class="plate-photo" src="img/pancakes.jpg" alt="Stack of pancakes"> -->
+        <div class="plate" role="img" aria-label="Placeholder photo of a stack of pancakes">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <ellipse cx="100" cy="128" rx="62" ry="16" fill="#c98a4b"/>
+            <ellipse cx="100" cy="112" rx="62" ry="16" fill="#e0a866"/>
+            <ellipse cx="100" cy="96" rx="62" ry="16" fill="#c98a4b"/>
+            <ellipse cx="100" cy="80" rx="62" ry="16" fill="#e8b878"/>
+            <rect x="86" y="52" width="28" height="22" rx="4" fill="#f6d36b"/>
+            <path d="M70 84 q10 22 4 34" stroke="#b5651d" stroke-width="7" fill="none" stroke-linecap="round"/>
+            <path d="M128 82 q-8 20 -2 32" stroke="#b5651d" stroke-width="7" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <p class="plate-badge">Pie of<br>the day:<br><strong>Cherry</strong></p>
+      </div>
+    </section>
+
+    <!-- ===== INFO STRIP ===== -->
+    <section class="info-strip" aria-label="Quick facts">
+      <p><strong>Open daily</strong> 6 AM &ndash; 3 PM</p>
+      <p><strong>Breakfast</strong> served all day</p>
+      <p><strong>Free coffee</strong> refill with any meal</p>
+    </section>
+
+    <!-- ===== MENU: classic diner menu with dotted leaders ===== -->
+    <section class="menu" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">Fresh every morning</p>
+        <h2>From the Griddle</h2>
+      </div>
+
+      <div class="menu-board">
+        <div class="menu-column">
+          <h3>Breakfast</h3>
+          <ul class="menu-list">
+            <li><span class="item">Two Eggs, Any Style</span><span class="dots"></span><span class="price">$7.50</span>
+              <small>Served with hash browns and toast</small></li>
+            <li><span class="item">Buttermilk Pancake Stack</span><span class="dots"></span><span class="price">$8.25</span>
+              <small>Three fluffy pancakes, butter and syrup</small></li>
+            <li><span class="item">Country Skillet</span><span class="dots"></span><span class="price">$10.95</span>
+              <small>Potatoes, sausage, peppers, two eggs</small></li>
+            <li><span class="item">Biscuits &amp; Sausage Gravy</span><span class="dots"></span><span class="price">$8.75</span>
+              <small>Two house-made biscuits</small></li>
+          </ul>
+        </div>
+
+        <div class="menu-column">
+          <h3>Lunch</h3>
+          <ul class="menu-list">
+            <li><span class="item">Patty Melt</span><span class="dots"></span><span class="price">$11.50</span>
+              <small>Swiss, grilled onions, rye bread</small></li>
+            <li><span class="item">Open-Faced Hot Turkey</span><span class="dots"></span><span class="price">$10.25</span>
+              <small>Mashed potatoes and gravy</small></li>
+            <li><span class="item">Chicken Salad Sandwich</span><span class="dots"></span><span class="price">$9.50</span>
+              <small>On a croissant with chips</small></li>
+            <li><span class="item">Cup of Soup &amp; Half Sandwich</span><span class="dots"></span><span class="price">$8.95</span>
+              <small>Soup changes daily</small></li>
+          </ul>
+        </div>
+      </div>
+      <p class="menu-note">Ask your server about gluten-free bread and egg substitutes.</p>
+    </section>
+
+    <!-- ===== SPECIALS: chalkboard ===== -->
+    <section class="specials" id="specials">
+      <div class="chalkboard">
+        <h2>This Week's Specials</h2>
+        <ul>
+          <li><span>Monday</span> Chicken Fried Steak <em>$11.99</em></li>
+          <li><span>Tuesday</span> Meatloaf &amp; Mashed Potatoes <em>$10.99</em></li>
+          <li><span>Wednesday</span> Homemade Chili &amp; Cornbread <em>$8.99</em></li>
+          <li><span>Thursday</span> Liver &amp; Onions <em>$10.49</em></li>
+          <li><span>Friday</span> Fish Fry <em>$12.49</em></li>
+        </ul>
+      </div>
+      <div class="specials-text">
+        <p class="eyebrow">Made from scratch</p>
+        <h2>Pies baked in-house every day</h2>
+        <p>Our pie case changes with the seasons: cherry, pecan, coconut cream, and a sugar-free apple for anyone watching their sweets.</p>
+        <p class="quote">&ldquo;Best breakfast in town, and they remember your order.&rdquo;<br><small>&ndash; A happy regular</small></p>
+      </div>
+    </section>
+
+    <!-- ===== OUR STORY ===== -->
+    <section class="story" id="story">
+      <div class="story-photo">
+        <!-- PLACEHOLDER PHOTO. Replace this <div> with:
+             <img src="img/owners.jpg" alt="The owners behind the counter"> -->
+        <div class="photo-placeholder" role="img" aria-label="Placeholder photo of the owners"></div>
+      </div>
+      <div class="story-text">
+        <p class="eyebrow">Our story</p>
+        <h2>Three generations behind the counter</h2>
+        <p>What started as a six-stool lunch counter is now the neighborhood spot for Saturday pancakes and Sunday coffee. The recipes haven't changed much, and neither has the welcome.</p>
+      </div>
+    </section>
+
+    <!-- ===== VISIT ===== -->
+    <section class="visit" id="visit">
+      <div>
+        <h2>Come on in</h2>
+        <!-- CUSTOMIZE: address -->
+        <p>123 Main Street<br>Your Town, ST 00000</p>
+        <p><a href="tel:+15555550142">(555) 555-0142</a></p>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <table class="hours">
+          <tr><th scope="row">Mon &ndash; Fri</th><td>6:00 AM &ndash; 3:00 PM</td></tr>
+          <tr><th scope="row">Saturday</th><td>6:00 AM &ndash; 3:00 PM</td></tr>
+          <tr><th scope="row">Sunday</th><td>7:00 AM &ndash; 2:00 PM</td></tr>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="checker" aria-hidden="true"></div>
+    <p>&copy; 2026 Sunny Side Diner &middot; <a href="mailto:hello@example.com">hello@example.com</a></p>
+  </footer>
+
+</body>
+</html>

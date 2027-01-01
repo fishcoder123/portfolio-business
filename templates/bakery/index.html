@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Honey Crumb Bakery | Fresh Bread &amp; Pastries</title>
+  <meta name="description" content="Neighborhood bakery baking sourdough, croissants, cakes, and cookies every morning.">
+
+  <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== CENTERED HEADER: logo in the middle, nav centered underneath ===== -->
+  <header class="site-header">
+    <p class="header-note">Baked fresh daily &middot; Open from 7 AM</p>
+    <!-- CUSTOMIZE: bakery name -->
+    <a class="logo" href="#top">
+      <svg viewBox="0 0 64 40" aria-hidden="true">
+        <path d="M8 30 C8 14 22 6 32 6 C42 6 56 14 56 30 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+        <path d="M22 14 L26 28 M32 10 L32 28 M42 14 L38 28" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M4 34 H60" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      Honey Crumb <em>Bakery</em>
+    </a>
+    <nav class="center-nav" aria-label="Main">
+      <ul>
+        <li><a href="#bakes">Today's Bakes</a></li>
+        <li><a href="#cakes">Custom Cakes</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO: centered text with a row of round pastry "photos" ===== -->
+    <section class="hero">
+      <h1>Warm bread, sweet mornings.</h1>
+      <p class="hero-lead">Sourdough loaves, buttery croissants, and celebration cakes made by hand in our little shop on the corner.</p>
+      <a class="btn" href="#bakes">See Today's Bakes</a>
+
+      <div class="pastry-row">
+        <!-- PLACEHOLDERS. To use real photos, replace each <div class="pastry ..."> with:
+             <img class="pastry" src="img/croissant.jpg" alt="Croissant"> -->
+        <figure>
+          <div class="pastry pastry-1" role="img" aria-label="Placeholder photo of croissants"></div>
+          <figcaption>Croissants</figcaption>
+        </figure>
+        <figure class="pastry-big">
+          <div class="pastry pastry-2" role="img" aria-label="Placeholder photo of sourdough"></div>
+          <figcaption>Sourdough</figcaption>
+        </figure>
+        <figure>
+          <div class="pastry pastry-3" role="img" aria-label="Placeholder photo of cinnamon rolls"></div>
+          <figcaption>Cinnamon Rolls</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== TODAY'S BAKES: menu list in a soft card ===== -->
+    <section class="bakes" id="bakes">
+      <div class="bakes-card">
+        <h2>Today's Bakes</h2>
+        <p class="bakes-sub">Available until sold out</p>
+        <ul class="bake-list">
+          <li><span>Country Sourdough</span><span>$8</span></li>
+          <li><span>Seeded Rye</span><span>$9</span></li>
+          <li><span>Butter Croissant</span><span>$4</span></li>
+          <li><span>Chocolate Croissant</span><span>$4.50</span></li>
+          <li><span>Cinnamon Roll</span><span>$5</span></li>
+          <li><span>Blueberry Muffin</span><span>$3.75</span></li>
+          <li><span>Oatmeal Cookie</span><span>$2.50</span></li>
+          <li><span>Seasonal Fruit Tart</span><span>$6</span></li>
+        </ul>
+      </div>
+
+      <div class="bakes-side">
+        <h2>Pre-order for the weekend</h2>
+        <p>Order ahead by Thursday and pick up Saturday morning. Great for brunch, gifts, or just making sure you get the last loaf.</p>
+        <!-- CUSTOMIZE -->
+        <p><a class="btn btn-light" href="tel:+15555550155">Call (555) 555-0155</a></p>
+      </div>
+    </section>
+
+    <!-- ===== CUSTOM CAKES ===== -->
+    <section class="cakes" id="cakes">
+      <div class="section-head">
+        <h2>Custom Cakes</h2>
+        <p>Birthdays, weddings, and everything in between. Please order at least one week ahead.</p>
+      </div>
+      <div class="cake-row">
+        <article>
+          <div class="cake-icon" aria-hidden="true">&#127874;</div>
+          <h3>Celebration Cakes</h3>
+          <p>Two or three layers, your choice of flavor and frosting.</p>
+          <p class="from">From $45</p>
+        </article>
+        <article>
+          <div class="cake-icon" aria-hidden="true">&#127856;</div>
+          <h3>Cupcake Dozen</h3>
+          <p>Mix and match flavors for parties and offices.</p>
+          <p class="from">From $30</p>
+        </article>
+        <article>
+          <div class="cake-icon" aria-hidden="true">&#127880;</div>
+          <h3>Wedding Cakes</h3>
+          <p>Tasting appointment included. Book 2 months ahead.</p>
+          <p class="from">From $250</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+      <blockquote>
+        &ldquo;We started baking bread for our neighbors from our home kitchen. Ten years later, the line still forms before sunrise.&rdquo;
+        <footer>&ndash; The owners</footer>
+      </blockquote>
+    </section>
+
+    <!-- ===== VISIT ===== -->
+    <section class="visit" id="visit">
+      <h2>Visit the Bakery</h2>
+      <div class="visit-grid">
+        <!-- CUSTOMIZE -->
+        <p><strong>Address</strong><br>78 Corner Street<br>Your Town, ST 00000</p>
+        <p><strong>Hours</strong><br>Wed &ndash; Sun: 7 AM &ndash; 2 PM<br>Mon &amp; Tue: Closed</p>
+        <p><strong>Contact</strong><br><a href="tel:+15555550155">(555) 555-0155</a><br><a href="mailto:hello@example.com">hello@example.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Honey Crumb Bakery</p>
+  </footer>
+
+</body>
+</html>

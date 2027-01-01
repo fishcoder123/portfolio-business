@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marigold &amp; Thread | Independent Boutique</title>
+  <meta name="description" content="Small independent clothing and gift boutique with new arrivals every week.">
+
+  <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== ANNOUNCEMENT STRIP ===== -->
+  <p class="announce">New arrivals every Friday &middot; Free local pickup</p>
+
+  <!-- ===== THIN TOP NAV ===== -->
+  <header class="site-header">
+    <nav class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="#new">New In</a></li>
+        <li><a href="#shop">Shop</a></li>
+      </ul>
+      <!-- CUSTOMIZE: boutique name -->
+      <a class="logo" href="#top">Marigold <em>&amp;</em> Thread</a>
+      <ul class="nav-right">
+        <li><a href="#about">About</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== SPLIT HERO: 50/50 text and image ===== -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="kicker">Spring collection</p>
+        <h1>Clothes with<br><em>character</em>,<br>chosen with care.</h1>
+        <p class="hero-lead">A small boutique of clothing, jewelry, and gifts from independent makers.</p>
+        <a class="btn" href="#new">Shop New Arrivals</a>
+      </div>
+
+      <!-- PLACEHOLDER PHOTO. To use a real photo, replace this <div> with:
+           <img class="hero-image" src="img/hero.jpg" alt="Model wearing the spring collection"> -->
+      <div class="hero-image" role="img" aria-label="Placeholder fashion photo">
+        <span class="hero-label">Look 01 &mdash; Linen Set</span>
+      </div>
+    </section>
+
+    <!-- ===== NEW ARRIVALS: lookbook with one large + smaller items ===== -->
+    <section class="lookbook" id="new">
+      <div class="section-head">
+        <h2>New In</h2>
+        <a href="#shop">View all &rarr;</a>
+      </div>
+
+      <div class="lookbook-grid">
+        <article class="product feature">
+          <!-- PLACEHOLDER. Replace <div class="product-img ..."> with <img class="product-img" src="..." alt="..."> -->
+          <div class="product-img p1" role="img" aria-label="Placeholder product photo"></div>
+          <div class="product-info"><h3>Linen Wrap Dress</h3><span>$88</span></div>
+        </article>
+        <article class="product">
+          <div class="product-img p2" role="img" aria-label="Placeholder product photo"></div>
+          <div class="product-info"><h3>Striped Cotton Tee</h3><span>$34</span></div>
+        </article>
+        <article class="product">
+          <div class="product-img p3" role="img" aria-label="Placeholder product photo"></div>
+          <div class="product-info"><h3>Woven Market Tote</h3><span>$42</span></div>
+        </article>
+        <article class="product">
+          <div class="product-img p4" role="img" aria-label="Placeholder product photo"></div>
+          <div class="product-info"><h3>Gold Hoop Earrings</h3><span>$28</span></div>
+        </article>
+        <article class="product">
+          <div class="product-img p5" role="img" aria-label="Placeholder product photo"></div>
+          <div class="product-info"><h3>Cropped Denim Jacket</h3><span>$76</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== SHOP BY CATEGORY: text list ===== -->
+    <section class="categories" id="shop">
+      <p class="kicker">Shop by category</p>
+      <ul>
+        <li><a href="#">Dresses <span>24</span></a></li>
+        <li><a href="#">Tops <span>31</span></a></li>
+        <li><a href="#">Jewelry <span>18</span></a></li>
+        <li><a href="#">Bags &amp; Accessories <span>15</span></a></li>
+        <li><a href="#">Gifts <span>22</span></a></li>
+      </ul>
+    </section>
+
+    <!-- ===== ABOUT: marquee-style statement ===== -->
+    <section class="about" id="about">
+      <div class="about-inner">
+        <p class="about-statement">We believe getting dressed should feel personal. Every piece in the shop is picked by hand, tried on, and loved before it reaches the rack.</p>
+        <p class="about-sign">&ndash; The owner</p>
+      </div>
+    </section>
+
+    <!-- ===== NEWSLETTER + VISIT ===== -->
+    <section class="visit" id="visit">
+      <div>
+        <h2>Visit the shop</h2>
+        <!-- CUSTOMIZE -->
+        <p>210 Willow Street<br>Your Town, ST 00000</p>
+        <p>Tue &ndash; Sat: 10 AM &ndash; 6 PM<br>Sun: 12 PM &ndash; 4 PM</p>
+        <p><a href="tel:+15555550192">(555) 555-0192</a> &middot; <a href="mailto:hello@example.com">hello@example.com</a></p>
+      </div>
+      <div>
+        <h2>Get first look</h2>
+        <p>Sign up for new arrival emails. No spam, just pretty things.</p>
+        <!-- This form does not send anything yet. Connect it to a newsletter service
+             (for example Mailchimp) by setting action="" and method="post". -->
+        <form class="signup" action="#" method="post">
+          <label class="sr-only" for="email">Email address</label>
+          <input id="email" type="email" name="email" placeholder="you@example.com" required>
+          <button class="btn" type="submit">Sign Up</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Marigold &amp; Thread</p>
+    <ul>
+      <li><a href="#">Instagram</a></li>
+      <li><a href="#">Facebook</a></li>
+      <li><a href="#">Returns</a></li>
+    </ul>
+  </footer>
+
+</body>
+</html>
